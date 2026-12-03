@@ -1,5 +1,11 @@
 # Public development updates
 
+## December 3, 2026 — Updated interface previews
+
+Added matching light and dark interface designer captures of Time review, contacts and email draft preparation, together with a refreshed Workspace preview. All use fictional sample data or empty demonstration states. The new imagery describes the developing interface; it is not native functional acceptance or release certification.
+
+See the [visual showcase](SHOWCASE.md).
+
 ## December 2026 — Public showcase introduction
 
 The HOBS public showcase introduces the product's direction and selected development screenshots of Launch, Time, Workspace, AI & tools, Matters, Settings and Help.

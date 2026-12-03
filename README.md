@@ -6,14 +6,24 @@ HOBS is a proprietary Windows desktop software project bringing matter managemen
 
 Instead of asking people to reconstruct the context of their work each time they switch applications, HOBS aims to make that context easier to find, review and use.
 
-> **Development preview:** Screens shown here are from working development builds and use fictional test records or empty demonstration states. They are not a representation of a released product or a guarantee of feature availability.
+> **Development preview:** Screens shown here include running development-build captures and newer interface designer previews, with fictional test records or empty demonstration states. They are not a representation of a released product or a guarantee of feature availability.
 
 ## Explore HOBS
 
 <table>
-<tr><td width="50%"><b>Launch</b><br>Start from a matter and its saved workspace.<br><img src="assets/launch.png" alt="HOBS Launch, fictional test matters" width="330"></td><td width="50%"><b>Time</b><br>Review activity and prepare time-entry drafts.<br><img src="assets/time.png" alt="HOBS Time, empty demonstration review" width="330"></td></tr>
+<tr><td width="50%"><b>Launch</b><br>Start from a matter and its saved workspace.<br><img src="assets/launch.png" alt="HOBS Launch, fictional test matters" width="330"></td><td width="50%"><b>Time</b><br>Review activity and prepare time-entry drafts.<br><img src="assets/time-preview-light.png" alt="HOBS Time light-theme designer preview with fictional activity" width="330"></td></tr>
 <tr><td><b>AI &amp; tools</b><br>Find workflows, AI-assisted requests and Office tools.<br><img src="assets/tools.png" alt="HOBS AI and tools development screen" width="330"></td><td><b>Matters</b><br>Keep work organized around the matter.<br><img src="assets/matters.png" alt="HOBS Matters with fictional test clients" width="330"></td></tr>
 </table>
+
+### Light and dark themes
+
+The latest Time designer preview shows a populated example in both themes.
+
+| Light | Dark |
+|---|---|
+| <img src="assets/time-preview-light.png" width="300" alt="Time light theme"> | <img src="assets/time-preview-dark.png" width="300" alt="Time dark theme"> |
+
+[See more recent previews and running-app captures →](SHOWCASE.md)
 
 ## What HOBS is designed to bring together
 
