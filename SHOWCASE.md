@@ -1,6 +1,6 @@
 # Visual showcase
 
-This gallery distinguishes **December 2026 designer previews** from **running development-build captures**. All displayed records are fictional examples or empty demonstration states. The images are not release or functional acceptance evidence.
+This gallery distinguishes **December 2026 designer previews** from **running development-build captures** and **illustrated design references**. All displayed records are fictional examples or empty demonstration states. The images are not release or functional acceptance evidence.
 
 ## Latest interface previews — December 3, 2026
 

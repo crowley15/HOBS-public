@@ -6,7 +6,7 @@ HOBS is a proprietary Windows desktop software project bringing matter managemen
 
 Instead of asking people to reconstruct the context of their work each time they switch applications, HOBS aims to make that context easier to find, review and use.
 
-> **Development preview:** Screens shown here include running development-build captures and newer interface designer previews, with fictional test records or empty demonstration states. They are not a representation of a released product or a guarantee of feature availability.
+> **Development preview:** Screens shown here include running development-build captures, newer interface designer previews and illustrated design references, with fictional test records or empty demonstration states. They are not a representation of a released product or a guarantee of feature availability.
 
 ## Explore HOBS
 
@@ -24,6 +24,15 @@ The latest Time designer preview shows a populated example in both themes.
 | <img src="assets/time-preview-light.png" width="300" alt="Time light theme"> | <img src="assets/time-preview-dark.png" width="300" alt="Time dark theme"> |
 
 [See more recent previews and running-app captures →](SHOWCASE.md)
+
+### Everyday interactions
+
+| Dashboard | Activity recording |
+|---|---|
+| <img src="assets/dashboard-selected-work-design-dark.png" width="300" alt="Illustrative dashboard with a selected fictional work item and matter details"> | <img src="assets/recording-on-light.png" width="300" alt="Actual light-theme test showing Recording ON"> |
+| Design reference: inspect reviewed work and matter context. | Running-app capture: visible recording status during a fictional test. |
+
+[Explore quick actions, popouts, matter details and recording states →](SHOWCASE.md#everyday-interactions)
 
 ## What HOBS is designed to bring together
 
