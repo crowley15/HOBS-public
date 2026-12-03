@@ -38,6 +38,46 @@ A refreshed workspace layout foregrounds the workday and saved window arrangemen
 
 ---
 
+## Everyday interactions
+
+HOBS is designed to stay useful throughout the workday, not just on its main pages. These examples show focused actions, related matter information, and visible activity-recording controls.
+
+### Quick actions and time notes
+
+| Frequent settings | Quick time note |
+|---|---|
+| <img src="assets/quick-settings-design-dark.png" width="340" alt="Frequent settings menu configuration design reference"> | <img src="assets/quick-time-note-design-dark.png" width="340" alt="Quick time note dialog design reference"> |
+| Design reference: choose frequently used settings for the compact menu. | Design reference: capture a rough time note without leaving the work context. |
+
+### Dashboard popout and matter details
+
+| Dashboard popout | Dashboard with a selected work item |
+|---|---|
+| <img src="assets/dashboard-popout-dark.png" width="340" alt="Actual development-build dashboard popout, empty demonstration state"> | <img src="assets/dashboard-selected-work-design-dark.png" width="340" alt="Illustrated dashboard with fictional work and selected matter details"> |
+| Running-app capture: dashboard opens as a separate view. | Design reference: inspect a fictional work item and its associated matter. |
+
+| Matter desk | Additional matter resources |
+|---|---|
+| <img src="assets/matter-desk-dark.png" width="340" alt="Actual HOBS matter desk with fictional test matter"> | <img src="assets/matter-resources-design-dark.png" width="340" alt="Illustrative matter details and resource selection"> |
+| Running-app capture: selected matter overview, work, dates, contacts and resources. | Design reference: access additional resources in the matter context. |
+
+### Activity recording: on versus off
+
+| Recording ON | Recording OFF |
+|---|---|
+| <img src="assets/recording-on-light.png" width="340" alt="Actual light-theme recording test with red Recording ON indicator"> | <img src="assets/recording-off-light.png" width="340" alt="Actual light-theme screenshot after stopping recording with green Recording OFF indicator"> |
+| Running-app capture: recording permitted activity during a short fictional test. | Running-app capture: recording stopped after the test. |
+
+Recording status is visible in the sidebar. Capture choices and privacy controls are accessible to the user. These captures show a controlled test, not real client activity or a live recording session.
+
+### Compact Time popout
+
+<img src="assets/time-calendar-popout-dark.png" width="340" alt="Actual compact time popout with a date-range calendar and fictional activity">
+
+Running-app capture: choose an activity day or date range in a compact calendar popout.
+
+---
+
 ## Running development-build captures — November 30, 2026
 
 ## Launch and time
