@@ -1,110 +1,78 @@
-# Visual showcase
+# Inside HOBS
 
-This gallery distinguishes **December 2026 designer previews** from **running development-build captures** and **illustrated design references**. All displayed records are fictional examples or empty demonstration states. The images are not release or functional acceptance evidence.
+[Launch](#launch-and-workspace) · [Matters](#matters-and-dashboard) · [Time](#time-and-activity) · [Tools](#ai-and-tools) · [Everyday interactions](#everyday-interactions) · [Help](#help)
 
-## Latest interface previews — December 3, 2026
+These December 2026 previews show the dark interface rendered in Blend. The examples use fictional matters and sample activity. Select an image to see it at its captured size. The [Windows pre-release](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8) may differ in appearance and behavior.
 
-Cropped directly from actual interface designer captures; the development environment is excluded. Each preview is illustrative, not a running-app screenshot.
+## Launch and Workspace
 
-### Time review
+**Launch** starts with the current matter. **Workspace** starts with the way you arrange your desktop. The distinction matters when you want to open a single client folder without reopening your whole workday.
 
-| Light | Dark |
-|---|---|
-| <img src="assets/time-preview-light.png" width="340" alt="Light Time preview with fictional activity"> | <img src="assets/time-preview-dark.png" width="340" alt="Dark Time preview with fictional activity"> |
+| Launch | Workspace |
+| --- | --- |
+| [![Full Launch panel with a right dock, favorites, current matter and Recording off](assets/launch.png)](assets/launch.png) | [![Workspace showing Start my workday, Edit routine, Window layouts and Dock, pin and resize](assets/workspace.png)](assets/workspace.png) |
+| The right dock keeps favorites and matter details in reach. Recording status appears near the bottom. | The workday routine sits above window layouts and controls for the size and position of HOBS. |
 
-Daily totals, a manual time note, saved drafts and grouped activity appear together.
+## Matters and Dashboard
 
-### Contacts and recipient groups
+In **Matters**, selecting *Supply agreement* reveals the client and matter number. **Open matter** and **Launch workspace** are separate actions. On the **Dashboard**, each item has an **Inspect** button, whether it’s an agreement to review, a date to confirm or a meeting.
 
-| Light | Dark |
-|---|---|
-| <img src="assets/contacts-preview-light.png" width="340" alt="Light contacts preview with fictional person"> | <img src="assets/contacts-preview-dark.png" width="340" alt="Dark contacts preview with fictional person"> |
+| Selected matter | Today’s dashboard |
+| --- | --- |
+| [![Supply agreement with Open matter, Favorite, Launch workspace and Edit](assets/matters.png)](assets/matters.png) | [![Three sample items with Inspect actions and a source check time](assets/dashboard.png)](assets/dashboard.png) |
 
-A compact view of saved contacts, organizations and recipient groups using fictional examples.
+### When there’s nothing to review
 
-### Email draft preparation
+The empty view offers a way to update information. The filters panel shows how the scope, time window and categories shape the list.
 
-| Light | Dark |
-|---|---|
-| <img src="assets/email-draft-preview-light.png" width="340" alt="Light email draft preparation preview"> | <img src="assets/email-draft-preview-dark.png" width="340" alt="Dark email draft preparation preview"> |
+| Empty dashboard | Filters and categories | Narrow dashboard |
+| --- | --- | --- |
+| [![No reviewed work, with Update HOBS information](assets/dashboard-empty.png)](assets/dashboard-empty.png) | [![Scope, time window, categories and custom category form](assets/dashboard-filters.png)](assets/dashboard-filters.png) | [![Dashboard in a narrow column with the three sample items](assets/dashboard-narrow.png)](assets/dashboard-narrow.png) |
 
-Review an editable draft before creating it. The shown content is fictional and the preview did not send email.
+## Time and activity
 
-### Workspace
+The example day shows **7h 36m recorded**. The summary separates included and excluded time and flags **1h 4m unassigned**. Below it, a saved draft still needs hours. The activity list gives the reviewer a way to compare that draft with individual documents and apps.
 
-<img src="assets/workspace-preview-dark.png" width="330" alt="Dark workspace designer preview">
+[<img src="assets/time.png" width="440" alt="Time with recorded hours, top matters, a quick note, saved drafts and activity grouped by document">](assets/time.png)
 
-A refreshed workspace layout foregrounds the workday and saved window arrangements.
+## AI and tools
 
----
+**AI & tools** groups tasks by what you want to do. **All tools** is the directory for finding a command by name, category, favorite or recent use.
+
+| AI & tools | All tools |
+| --- | --- |
+| [![Workflows, Office tools, Send files to ChatGPT, Update HOBS information and task shortcuts](assets/ai-tools.png)](assets/ai-tools.png) | [![Search field, category selector, All, Favorites and Recent above tool categories](assets/all-tools.png)](assets/all-tools.png) |
 
 ## Everyday interactions
 
-HOBS is designed to stay useful throughout the workday, not just on its main pages. These examples show focused actions, related matter information, and visible activity-recording controls.
+### Open a resource directly
 
-### Quick actions and time notes
+The Launch panel lists the folder, iManage workspace, ChatGPT link and client portal separately. **Open other resource** sits below the named shortcuts.
 
-| Frequent settings | Quick time note |
-|---|---|
-| <img src="assets/quick-settings-design-dark.png" width="340" alt="Frequent settings menu configuration design reference"> | <img src="assets/quick-time-note-design-dark.png" width="340" alt="Quick time note dialog design reference"> |
-| Design reference: choose frequently used settings for the compact menu. | Design reference: capture a rough time note without leaving the work context. |
+[![Launch shortcuts for workflows and matter resources](assets/launch-actions.png)](assets/launch-actions.png)
 
-### Dashboard popout and matter details
+### Save a note for later
 
-| Dashboard popout | Dashboard with a selected work item |
-|---|---|
-| <img src="assets/dashboard-popout-dark.png" width="340" alt="Actual development-build dashboard popout, empty demonstration state"> | <img src="assets/dashboard-selected-work-design-dark.png" width="340" alt="Illustrated dashboard with fictional work and selected matter details"> |
-| Running-app capture: dashboard opens as a separate view. | Design reference: inspect a fictional work item and its associated matter. |
+The example note describes a quarter hour of work. The matter field is optional. **Save note draft** sits beside **Review notes**, with existing drafts immediately below.
 
-| Matter desk | Additional matter resources |
-|---|---|
-| <img src="assets/matter-desk-dark.png" width="340" alt="Actual HOBS matter desk with fictional test matter"> | <img src="assets/matter-resources-design-dark.png" width="340" alt="Illustrative matter details and resource selection"> |
-| Running-app capture: selected matter overview, work, dates, contacts and resources. | Design reference: access additional resources in the matter context. |
+[![Quick note and saved drafts detail](assets/time-note.png)](assets/time-note.png)
 
-### Activity recording: on versus off
+### Check how a ChatGPT request works
 
-| Recording ON | Recording OFF |
-|---|---|
-| <img src="assets/recording-on-light.png" width="340" alt="Actual light-theme recording test with red Recording ON indicator"> | <img src="assets/recording-off-light.png" width="340" alt="Actual light-theme screenshot after stopping recording with green Recording OFF indicator"> |
-| Running-app capture: recording permitted activity during a short fictional test. | Running-app capture: recording stopped after the test. |
+The [expanded AI & tools page](assets/ai-tools-expanded.png) explains the manual handoff. You review the files, attach them in ChatGPT and bring the reply back for review before saving changes.
 
-Recording status is visible in the sidebar. Capture choices and privacy controls are accessible to the user. These captures show a controlled test, not real client activity or a live recording session.
+[![Expanded How ChatGPT requests work explanation](assets/chatgpt-help.png)](assets/chatgpt-help.png)
 
-### Compact Time popout
+## Help
 
-<img src="assets/time-calendar-popout-dark.png" width="340" alt="Actual compact time popout with a date-range calendar and fictional activity">
+**Get started** offers a short orientation. Someone looking for a specific answer can search, choose a common topic or open a guide. The examples below show the help articles for each task.
 
-Running-app capture: choose an activity day or date range in a compact calendar popout.
+| Help home | Find the right matter |
+| --- | --- |
+| [![Help search, Get started, Meet HOBS, common topics and support](assets/help.png)](assets/help.png) | [![Matter search and CM guide with client, name and number search instructions](assets/matter-search.png)](assets/matter-search.png) |
 
----
+| Matter desk guide | Find and launch guide |
+| --- | --- |
+| [![Matter desk article with Open related page and Related help](assets/matter-desk-guide.png)](assets/matter-desk-guide.png) | [![Find and launch article about checking resources before opening a workspace](assets/find-and-launch.png)](assets/find-and-launch.png) |
 
-## Running development-build captures — November 30, 2026
-
-## Launch and time
-
-| Launch | Time |
-|---|---|
-| <img src="assets/launch.png" width="340" alt="Launch with test matters"> | <img src="assets/time.png" width="340" alt="Time review without observations"> |
-| Return to a matter and its resources. | Prepare and review time drafts. |
-
-## Workspace and AI & tools
-
-| Workspace | AI & tools |
-|---|---|
-| <img src="assets/workspace.png" width="340" alt="Workspace menu"> | <img src="assets/tools.png" width="340" alt="AI and tools landing page"> |
-| Organize window layouts and workday resources. | Discover workflows and task-oriented tools. |
-
-## Matters and settings
-
-| Matters | Settings |
-|---|---|
-| <img src="assets/matters.png" width="340" alt="Fictional matter and client examples"> | <img src="assets/settings.png" width="340" alt="Settings categories"> |
-| Review matter context and associated work. | Find preferences and user-facing controls. |
-
-## Help and appearance
-
-| Help | Appearance |
-|---|---|
-| <img src="assets/help.png" width="340" alt="Help landing page"> | <img src="assets/appearance.png" width="340" alt="Appearance with light and dark theme options"> |
-
-More demonstration captures will be added as suitable imagery is available.
+[Back to HOBS](README.md) · [Windows download and instructions](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8)

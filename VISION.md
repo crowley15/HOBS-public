@@ -1,17 +1,19 @@
-# Product vision
+# One matter across the workday
 
-Professional work rarely takes place in a single application. It moves among documents, correspondence, research, calendars, matters, and time records.
+A lawyer might start with a supply agreement, compare it with a prior draft, check a follow-up date and write a time entry hours later. The same matter connects each step, even when the work moves across several applications.
 
-HOBS is being developed around that reality.
+HOBS aims to keep that connection visible.
 
-The product aims to make everyday work more coherent: begin with the right context, work with familiar applications, review activity and drafts, and use AI assistance when it is helpful.
+## Keep the current matter in view
 
-Three priorities guide the public product direction:
+The [Launch dock](SHOWCASE.md#launch-and-workspace) keeps the selected matter close to its folder, workflows and resources. The goal is to make it easy to check which file you’re working on before opening the next document.
 
-- **Less friction:** reduce repetitive navigation and context switching.
-- **Professional judgment:** support people in reviewing and deciding what to do with work.
-- **Clarity:** make work, draft decisions and user-facing controls understandable.
+## Make the day easier to review
 
-Over time, HOBS aims to support more sustained assistance and coordinated work while preserving meaningful human oversight. This is a direction of development, not a claim of presently available unattended operation.
+The [Dashboard](SHOWCASE.md#matters-and-dashboard) brings reviewed work and dates together. [Time](SHOWCASE.md#time-and-activity) gives a different perspective on the same day, with activity records alongside notes and drafts. The person doing the work decides what belongs in the final entry.
 
-HOBS's proprietary implementation and internal research remain private.
+## Keep decisions visible
+
+A useful assistant should make it easy to see what will be shared or saved. The [ChatGPT request guide](SHOWCASE.md#everyday-interactions) illustrates that principle by separating file selection, the exchange with ChatGPT and review of the reply.
+
+[Explore the interface](SHOWCASE.md) · [Back to HOBS](README.md)

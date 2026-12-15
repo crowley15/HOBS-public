@@ -1,31 +1,25 @@
-# Capabilities
+# What you can do in HOBS
 
-HOBS brings several related work experiences into one desktop environment. The descriptions below explain the product's intended capabilities; they are not promises that every function is ready for production use.
+The [interface previews](SHOWCASE.md) show how these tasks fit together. Availability varies by build, and some tools require separate integrations.
 
-## Launch — resume work with context
+## Start a workday
 
-Find a saved matter and review its associated workspace before opening resources. The goal is to make returning to a piece of work less fragmented.
+[Workspace](SHOWCASE.md#launch-and-workspace) puts **Start my workday** beside the controls for editing or favoriting a routine. **Window layouts** is where you manage arrangements. **Dock, pin & resize** controls where HOBS itself sits.
 
-## Time — review before finalizing
+## Return to a client file
 
-Review activity evidence, organize time by matter, prepare narratives and draft time entries. The development interface distinguishes observed activity from reviewed and included activity. A draft is not a submitted billable entry.
+[Matters](SHOWCASE.md#matters-and-dashboard) shows the selected record beneath the results. Check the client and number, then decide whether to open the matter, edit it or launch its workspace. [Launch](SHOWCASE.md#launch-and-workspace) puts the current matter’s resources next to workflows such as preparing a status update.
 
-## Workspace — make the desktop work for you
+## Review what needs attention
 
-Organize favorite resources, window layouts, and routines for starting the workday. HOBS is designed to make familiar applications and saved arrangements easier to return to.
+The [Dashboard](SHOWCASE.md#matters-and-dashboard) brings work, follow-ups and calendar items into a single view. You can see when the saved source was checked. Refreshing saved results and updating HOBS information have separate controls.
 
-## AI & tools — assistance where work happens
+## Reconstruct a day
 
-Explore saved workflows, prepare one-time AI requests, and access office-oriented tools. The objective is to make assistance useful within professional work rather than requiring users to start every task from a blank conversation.
+[Time](SHOWCASE.md#time-and-activity) shows recorded totals, unassigned time and a breakdown by matter. A short note can become a draft for later review. Search the activity list by app, document or matter to check the details before finalizing a narrative.
 
-## Matters — keep the work together
+## Find a tool or an answer
 
-Organize information around matters: work, dates, people and relevant resources. HOBS aims to make the selected matter clear and its associated information easier to access.
+[AI & tools](SHOWCASE.md#ai-and-tools) groups workflows, Office tasks and ChatGPT requests. **All tools** adds search and filters. [Help](SHOWCASE.md#help) offers guides with **Open related page** so you can return to the task.
 
-## Settings and Help — make controls discoverable
-
-The development experience includes a searchable settings area, appearance choices and help topics. HOBS aims to keep activity-related settings, preferences and guidance accessible.
-
-## Development status
-
-The supplied screenshots demonstrate interface development, not full functional or release acceptance. Integration availability, supported environments, and operational readiness will be announced as verified.
+[Back to HOBS](README.md) · [Preview limitations](FAQ.md)

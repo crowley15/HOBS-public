@@ -1,22 +1,27 @@
 # Frequently asked questions
 
-**What is HOBS?**  
-A proprietary Windows desktop software project intended to bring matter-based professional work, time review, workspace tools and AI-assisted tasks together.
+### Where can I download HOBS?
 
-**Who is HOBS for?**  
-Its design focuses on professionals working across multiple applications and matters, including legal professionals.
+Open the [HOBS 1.9.8 Windows x64 pre-release](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8). Under **Assets**, choose **HOBS-1.9.8-Windows-x64-Public.zip**. Close HOBS, extract the ZIP into a new local folder and double-click **START-HOBS.cmd** in the extracted folder.
 
-**Is HOBS open source?**  
-No. This repository publishes product information and demonstration assets, not application source code.
+### Will my copy look exactly like the previews?
 
-**Can I download or install HOBS from here?**  
-This showcase is not a software distribution channel. Availability announcements will be published when appropriate.
+The [showcase](SHOWCASE.md) uses December 2026 Blend renders of the redesigned interface. They show sample states, including expanded controls and a narrow dashboard. The Windows build may differ. The public ZIP omits optional browser, Outlook, Word macro and ChatGPT setup components.
 
-**Do these screenshots contain client data?**  
-No. The displayed matter/client records are fictional test examples; other screens use empty demonstration states.
+### Whose information appears in the images?
 
-**Does HOBS submit time or act on my behalf automatically?**  
-The product direction emphasizes meaningful review and user-facing controls. In the time interface shown, the draft is a local review, not a submitted billable entry. This showcase does not claim autonomous production operation.
+The matter names, clients, files and activity are examples. The dashboard also shows how the page looks before any reviewed items are available.
 
-**How can I keep up with HOBS?**  
-Star or watch this repository for public product news and updates.
+### Is recorded time automatically a billable entry?
+
+Recorded activity is evidence for review. The [Time example](SHOWCASE.md#time-and-activity) shows a separate draft that still needs hours. Saving a note does not submit a bill.
+
+### How do ChatGPT requests work?
+
+The [request guide](SHOWCASE.md#everyday-interactions) describes a manual exchange. You choose and review the files, attach them in ChatGPT and bring the matching reply back to HOBS for review.
+
+### Why does GitHub list two “Source code” downloads?
+
+GitHub packages this showcase at the release tag as ZIP and tar.gz archives. They contain documentation and images from that tag. HOBS is proprietary, and its application source stays private. The current gallery is on [main](SHOWCASE.md).
+
+[Back to HOBS](README.md) · [Development updates](UPDATES.md) · [Intellectual property notice](NOTICE.md)

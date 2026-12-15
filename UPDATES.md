@@ -1,19 +1,13 @@
-# Public development updates
+# Development updates
 
-## December 3, 2026 — Everyday interactions
+## December 15, 2026 — A tour of the redesigned desktop
 
-Expanded the visual showcase to include quick-action design references, dashboard and matter context, a compact Time popout, and actual light-theme Recording ON and OFF test captures. Running-app captures and design references are identified separately, with fictional examples throughout.
+The [new gallery](SHOWCASE.md) follows a matter from the right-hand Launch dock to a saved time draft. Compare [Dashboard views](SHOWCASE.md#matters-and-dashboard) with three items, with no reviewed work and at a narrow width. The [Help section](SHOWCASE.md#help) now includes the actual article layouts for matter search, the matter desk and launching a workspace.
 
-## December 3, 2026 — Updated interface previews
+This refresh replaces the earlier gallery with dark-theme Blend previews. Older theme comparisons, recording tests and illustrations have been retired from the current tour. The [1.9.8 Windows pre-release](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8) is unchanged.
 
-Added matching light and dark interface designer captures of Time review, contacts and email draft preparation, together with a refreshed Workspace preview. All use fictional sample data or empty demonstration states. The new imagery describes the developing interface; it is not native functional acceptance or release certification.
+## December 3, 2026 — First interaction previews
 
-See the [visual showcase](SHOWCASE.md).
+The original gallery added light and dark previews, recording examples and dashboard illustrations. Those images document an earlier interface.
 
-## December 2026 — Public showcase introduction
-
-The HOBS public showcase introduces the product's direction and selected development screenshots of Launch, Time, Workspace, AI & tools, Matters, Settings and Help.
-
-The interface is under active development. The screenshots document visible progress and do not establish full functional acceptance, production readiness, or release availability.
-
-Future updates will focus on demonstrated user-facing milestones.
+[Back to HOBS](README.md)
