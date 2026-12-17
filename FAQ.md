@@ -2,7 +2,7 @@
 
 ### Where can I download HOBS?
 
-Open the [HOBS 1.9.8 Windows x64 pre-release](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8). Under **Assets**, choose **HOBS-1.9.8-Windows-x64-Public.zip**. Close HOBS, extract the ZIP into a new local folder and double-click **START-HOBS.cmd** in the extracted folder.
+Open the [HOBS 1.9.8.1 Windows x64 pre-release](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.1). Under **Assets**, choose **HOBS-1.9.8.1-Windows-x64-Public.zip**. Close HOBS, extract the ZIP into a new local folder and double-click **START-HOBS.cmd** in the extracted folder.
 
 ### Will my copy look exactly like the previews?
 
