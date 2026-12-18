@@ -1,5 +1,9 @@
 # Development updates
 
+## December 18, 2026 — HOBS 1.9.8.2 for Windows
+
+[Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.2). Window layouts shows the selected diagram and preview action together. Narrow screens now show the complete selected window identity below the picker, wrap the backup destination and keep recording controls visible. Feedback puts Save local note beside Review support draft.
+
 ## December 15, 2026 — A tour of the redesigned desktop
 
 The [new gallery](SHOWCASE.md) follows a matter from the right-hand Launch dock to a saved time draft. Compare [Dashboard views](SHOWCASE.md#matters-and-dashboard) with three items, with no reviewed work and at a narrow width. The [Help section](SHOWCASE.md#help) now includes the actual article layouts for matter search, the matter desk and launching a workspace.
