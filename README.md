@@ -2,7 +2,7 @@
 
 HOBS is a Windows desktop app for people who work across matters. Start with a client file, open the resources you need, and keep a draft of the time you spend on it.
 
-[Download HOBS 1.9.8.2 for Windows x64](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.2) · [Explore the interface](SHOWCASE.md) · [FAQ](FAQ.md)
+[Download HOBS 1.9.8.3 for Windows x64](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.3) · [Explore the interface](SHOWCASE.md) · [FAQ](FAQ.md)
 
 ## Start with the matter
 

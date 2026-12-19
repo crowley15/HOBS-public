@@ -1,5 +1,9 @@
 # Development updates
 
+## December 19, 2026 — HOBS 1.9.8.3 for Windows
+
+[Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.3). Launch now combines matter search, details and resources. The narrow rail keeps Favorites and Dock visible. Time keeps the review open when sorting and exports included observations to CSV in one click.
+
 ## December 18, 2026 — HOBS 1.9.8.2 for Windows
 
 [Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.2). Window layouts shows the selected diagram and preview action together. Narrow screens now show the complete selected window identity below the picker, wrap the backup destination and keep recording controls visible. Feedback puts Save local note beside Review support draft.
