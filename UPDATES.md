@@ -1,5 +1,9 @@
 # Development updates
 
+## December 19, 2026 — HOBS 1.9.8.4 for Windows
+
+[Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.4). The briefcase opens Matter details in Launch. Time now creates one local ZIP with drafting instructions, manual logs and recorded activity by matter. Check it for private information before sharing.
+
 ## December 19, 2026 — HOBS 1.9.8.3 for Windows
 
 [Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.3). Launch now combines matter search, details and resources. The narrow rail keeps Favorites and Dock visible. Time keeps the review open when sorting and exports included observations to CSV in one click.
