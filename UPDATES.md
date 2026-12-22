@@ -1,5 +1,9 @@
 # Development updates
 
+## December 22, 2026 — HOBS 1.9.8.7 for Windows
+
+[Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.7). Help → Get started opens onboarding with a self-contained setup ZIP. The iManage launcher uses the saved matter workspace in Browser or Desktop mode.
+
 ## December 22, 2026 — HOBS 1.9.8.6 for Windows
 
 [Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.6). Start from Help or Update HOBS information to create a setup ZIP for a private ChatGPT Project. Preview the reply before approving changes. This version also centers the rail notification icon.
