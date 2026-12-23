@@ -1,5 +1,9 @@
 # Development updates
 
+## December 23, 2026 — HOBS 1.9.9 for Windows
+
+[Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9). HOBSpeak adds local dictation, spoken commands and editable Time notes. Open Settings → Recording & privacy → HOBSpeak to enable Windows shortcuts. English Base is included.
+
 ## December 22, 2026 — HOBS 1.9.8.7 for Windows
 
 [Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.7). Help → Get started opens onboarding with a self-contained setup ZIP. The iManage launcher uses the saved matter workspace in Browser or Desktop mode.

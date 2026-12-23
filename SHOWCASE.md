@@ -2,7 +2,7 @@
 
 [Launch](#launch-and-workspace) · [Matters](#matters-and-dashboard) · [Time](#time-and-activity) · [Tools](#ai-and-tools) · [Everyday interactions](#everyday-interactions) · [Help](#help)
 
-These December 2026 previews show the dark interface rendered in Blend. The examples use fictional matters and sample activity. Select an image to see it at its captured size. The [Windows pre-release](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.7) may differ in appearance and behavior.
+These December 2026 previews show the dark interface rendered in Blend. The examples use fictional matters and sample activity. Select an image to see it at its captured size. The [Windows pre-release](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9) may differ in appearance and behavior.
 
 ## Launch and Workspace
 
@@ -75,4 +75,4 @@ The [expanded AI & tools page](assets/ai-tools-expanded.png) explains the manual
 | --- | --- |
 | [![Matter desk article with Open related page and Related help](assets/matter-desk-guide.png)](assets/matter-desk-guide.png) | [![Find and launch article about checking resources before opening a workspace](assets/find-and-launch.png)](assets/find-and-launch.png) |
 
-[Back to HOBS](README.md) · [Windows download and instructions](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.8.7)
+[Back to HOBS](README.md) · [Windows download and instructions](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9)
