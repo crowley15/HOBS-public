@@ -1,5 +1,9 @@
 # Development updates
 
+## December 23, 2026 — HOBS 1.9.9.2 for Windows
+
+[Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9.2). Fixes a reproducible dictation cancellation crash while retaining live preview. Feedback and troubleshooting drafts include a removable combined diagnostics ZIP. Check logs for sensitive details before sharing.
+
 ## December 23, 2026 — HOBS 1.9.9.1 for Windows
 
 [Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9.1). HOBSpeak now previews dictation, recognizes more spoken matter and application names, and appears directly in Settings. Shortcuts default on for new profiles.
