@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="222" viewBox="0 0 1200 222" role="img" aria-label="HOBS for Windows. Matter workspace, time review and dictation.">
+<rect width="1200" height="222" rx="15" fill="#1d1b19"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="56" y="111" fill="#f7f4ee" font-size="76" letter-spacing="14">HOBS</text><text x="60" y="160" fill="#e7cb96" font-size="18" letter-spacing="4">FOR WINDOWS</text></g>
+<g fill="none" stroke="#e7cb96" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<rect x="560" y="83" width="76" height="55" rx="6"/><path d="M582 83v-9q0-5 5-5h22q5 0 5 5v9m-54 19q38 17 76 0m-38 4v10"/>
+<circle cx="821" cy="105" r="36"/><path d="M821 83v23l15 9"/>
+<rect x="1029" y="66" width="28" height="50" rx="14"/><path d="M1017 103a26 26 0 0 0 52 0m-26 26v16m-13 0h26"/></g>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#f7f4ee" text-anchor="middle"><text x="598" y="177">Matter workspace</text><text x="821" y="177">Time review</text><text x="1043" y="177">HOBSpeak</text></g></svg>

@@ -1,5 +1,9 @@
 # Development updates
 
+## December 23, 2026 — HOBS 1.9.9.5 for Windows
+
+[Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9.5). Use Ctrl+Alt+Space for commands. Ask for a matter resource, prepare a time export or run a saved layout. Word tools lists 98 actions with the separately installed 1.3.6 toolkit. Support drafts open with one fewer step.
+
 ## December 23, 2026 — HOBS 1.9.9.4 for Windows
 
 [Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9.4). HOBSpeak now recognizes more resource names and commands for adding a time note, switching matters, opening saved AI resources and preparing an information update ZIP. Uploading remains manual.
