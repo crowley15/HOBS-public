@@ -6,9 +6,19 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 [**Download the Windows x64 preview · 1.9.9.5**](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9.5) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
-[![HOBS Launch design preview showing workflows and matter resources](assets/launch-actions.png)](SHOWCASE.md#launch-and-workspace)
+## HOBS on Windows
 
-*Design preview with sample data. Individual screens vary by version and configuration.*
+<table>
+<tr><td width="58%" valign="top"><b>Set up your workspace</b><br><br><img src="assets/windows/setup.png" alt="HOBS in light mode showing the three setup steps and Prepare setup ZIP"></td>
+<td width="42%" valign="top"><b>Check your dashboard</b><br><br><img src="assets/windows/dashboard.png" alt="Search reviewed dashboard work in light mode"><br><br>Find saved work and dates. Open the source to verify what changed.<br><br><b>Export a day of work</b><br><br><img src="assets/windows/export.png" alt="Date selector and Export time button"></td></tr>
+</table>
+
+<table>
+<tr><td width="48%" valign="top"><b>Restore a saved layout</b><br><br><img src="assets/windows/layouts.png" alt="Drafting layout with Word beside Outlook and Zoom"></td>
+<td width="52%" valign="top"><b>Dictate or give a command</b><br><br><img src="assets/windows/speech.png" alt="HOBSpeak dictation preview and voice commands"><br><br><b>Keep a time note</b><br><br><img src="assets/windows/time-note.png" alt="Enter or dictate a note and choose its matter"><br><br>Use the note alongside recorded activity when you review the day.</td></tr>
+</table>
+
+*Windows screenshots in light and dark mode. Client and matter information has been omitted.*
 
 ## A workday in HOBS
 
