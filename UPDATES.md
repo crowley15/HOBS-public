@@ -1,5 +1,9 @@
 # Development updates
 
+## December 23, 2026 — HOBS 1.9.9.4 for Windows
+
+[Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9.4). HOBSpeak now recognizes more resource names and commands for adding a time note, switching matters, opening saved AI resources and preparing an information update ZIP. Uploading remains manual.
+
 ## December 23, 2026 — HOBS 1.9.9.3 for Windows
 
 [Download the Windows x64 preview](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9.3). HOBSpeak processes speech inside the running app to address an administrator prompt. Live preview and safe cancellation remain available.
