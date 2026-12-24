@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Download the Windows x64 preview · 1.9.9.5**](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.9.5) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Download the Windows x64 preview · 1.9.10**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.10/HOBS-1.9.10-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -24,18 +24,18 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 | When you want to… | Start here |
 | --- | --- |
-| **Get set up** | Open **Help → Get started**. Prepare one ZIP with the instructions inside, share it with an approved AI project, then review the reply in HOBS. Repeat with **Update HOBS information** as your work changes. |
+| **Get set up** | Open **Setup & walkthroughs** and choose **Set up HOBS with ChatGPT**. Prepare one ZIP with the instructions inside, share it with an approved AI project, then review the reply in HOBS. Repeat with **Update HOBS information** as your work changes. |
 | **Start your morning** | Run **Start my workday** to open saved resources. Save a window layout and pin it to Favorites to bring your working arrangement back. |
-| **Switch matters** | Search by client, name or number in **Launch**. Open the matter’s saved iManage destination, ChatGPT Project, Harvey Space, folder or web link. Review its summary, work, dates and people without leaving the sidebar. |
+| **Switch matters** | Search by client, name or number in **Launch**. Open the matter’s saved iManage destination, ChatGPT Project, Harvey Space, folder or web link. In automatic mode, select the switch notice within 15 seconds to undo. If several matters match, choose one for now or remember the exact match when offered. |
 | **See what’s coming up** | Check the **Dashboard preview** in the sidebar. Open the full dashboard to search reviewed work and saved dates, inspect sources and change filters. Choose light or dark mode and a compact or expanded sidebar. |
 | **Work by voice** | Press **Ctrl+Space** to dictate or **Ctrl+Alt+Space** to give a command. Try “Open this matter’s summary” or “Add a time note”. Check your shortcuts and personal vocabulary in Settings. |
 | **Reconstruct the day** | When recording is on, HOBS tracks foreground activity locally. Review matter assignments, add manual notes and exclude unrelated work. **Export time** creates one ZIP for the selected day or date range. |
 
 ## Get started
 
-1. Open the [releases page](https://github.com/crowley15/HOBS-public/releases) and download the Windows x64 **Public.zip** asset. Extract the entire archive to a new local folder.
-2. Read **READ-ME-FIRST.txt**, then run **START-HOBS.cmd**. Back up your profile before switching versions.
-3. Open **Help → Get started**. Try a single matter and a saved resource first. Use **Ctrl+F** to find available tools.
+1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.10/HOBS-1.9.10-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
+2. Read **READ-ME-FIRST.txt**, then run **START-HOBS.cmd**.
+3. Open **Setup & walkthroughs**. Try a single matter and a saved resource first. Use **Ctrl+F** to find available tools.
 
 ## What stays under your control
 
