@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Download the Windows x64 preview · 1.9.10**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.10/HOBS-1.9.10-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Download the Windows x64 preview · 1.9.11**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.11/HOBS-1.9.11-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -24,7 +24,7 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 | When you want to… | Start here |
 | --- | --- |
-| **Get set up** | Open **Setup & walkthroughs** and choose **Set up HOBS with ChatGPT**. Prepare one ZIP with the instructions inside, share it with an approved AI project, then review the reply in HOBS. Repeat with **Update HOBS information** as your work changes. |
+| **Get set up** | In **Help** or **Settings**, open **Setup & walkthroughs** and choose **Set up HOBS with ChatGPT**. Prepare one ZIP with the instructions inside, share it with an approved AI project, then review the reply in HOBS. Repeat with **Update HOBS information** as your work changes. |
 | **Start your morning** | Run **Start my workday** to open saved resources. Save a window layout and pin it to Favorites to bring your working arrangement back. |
 | **Switch matters** | Search by client, name or number in **Launch**. Open the matter’s saved iManage destination, ChatGPT Project, Harvey Space, folder or web link. In automatic mode, select the switch notice within 15 seconds to undo. If several matters match, choose one for now or remember the exact match when offered. |
 | **See what’s coming up** | Check the **Dashboard preview** in the sidebar. Open the full dashboard to search reviewed work and saved dates, inspect sources and change filters. Choose light or dark mode and a compact or expanded sidebar. |
@@ -33,9 +33,9 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.10/HOBS-1.9.10-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
+1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.11/HOBS-1.9.11-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
 2. Read **READ-ME-FIRST.txt**, then run **START-HOBS.cmd**.
-3. Open **Setup & walkthroughs**. Try a single matter and a saved resource first. Use **Ctrl+F** to find available tools.
+3. Open **Help → Setup & walkthroughs**. Use an approved private AI project or add a matter yourself. Use **Ctrl+F** to find a matter or tool. Select **? → Walk me through it** on Launch, Time, Workspace or AI & tools for an illustrated tour.
 
 ## What stays under your control
 
