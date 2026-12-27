@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Download the Windows x64 preview · 1.9.13**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.13/HOBS-1.9.13-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Download the Windows x64 preview · 1.9.14**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.14/HOBS-1.9.14-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,11 +33,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.13/HOBS-1.9.13-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
+1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.14/HOBS-1.9.14-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
 2. Read **READ-ME-FIRST.txt**, then run **START-HOBS.cmd**.
 3. Open **Help → Setup & walkthroughs**. Use an approved private AI project or add a matter yourself. Use **Ctrl+F** to find a matter or tool. Select **? → Walk me through it** on Launch, Time, Workspace or AI & tools for an illustrated tour.
 
-For Word, open **AI & tools → Office tools → Word → Set up or fix Word tools**. Desktop Word and the separate approved toolkit are required. A starred command runs directly on the active document when HOBS can verify the target. Try it on a copy first.
+For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
+
+In **Settings → HOBSpeak**, copy or delete your last dictation. **Vocabulary → Import dictionary** accepts a personal text list or a Word dictionary with Dictionary Entry paragraphs. The local recovery copy is protected by your Windows account. Windows clipboard history or sync can retain a separate copy.
 
 Use **Favorites → Organize favorites** to group or reorder shortcuts. If a task fails, choose **? → Help me fix this** for step-by-step instructions.
 
