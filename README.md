@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Download the Windows x64 preview · 1.9.11**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.11/HOBS-1.9.11-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Download the Windows x64 preview · 1.9.12**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.12/HOBS-1.9.12-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,9 +33,11 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.11/HOBS-1.9.11-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
+1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.12/HOBS-1.9.12-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
 2. Read **READ-ME-FIRST.txt**, then run **START-HOBS.cmd**.
 3. Open **Help → Setup & walkthroughs**. Use an approved private AI project or add a matter yourself. Use **Ctrl+F** to find a matter or tool. Select **? → Walk me through it** on Launch, Time, Workspace or AI & tools for an illustrated tour.
+
+For Word, open **AI & tools → Office tools → Word**. Search for a command and choose **Favorite** to keep it in the sidebar. Running a macro requires desktop Word and the separately installed, approved toolkit. Check the selected document before applying changes.
 
 ## What stays under your control
 
