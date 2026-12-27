@@ -39,7 +39,9 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-In **Settings → HOBSpeak**, copy or delete your last dictation. **Vocabulary → Import dictionary** accepts a personal text list or a Word dictionary with Dictionary Entry paragraphs. The local recovery copy is protected by your Windows account. Windows clipboard history or sync can retain a separate copy.
+**Updated 1.9.14 download.** Download the ZIP again if your copy still asks you to import the dictionary. In **Settings → HOBSpeak → Vocabulary**, look for **5,579 words and phrases built in**. The vocabulary works automatically for dictation and commands. You can still add a personal list or type corrections. Copy or delete your last dictation in HOBSpeak. The local recovery copy is protected by your Windows account. Windows clipboard history or sync can keep a separate copy.
+
+With a copy of your file open in desktop Word, press **Ctrl+Alt+Space** by default, say **“Apply Bold defined terms to this document”** and press the shortcut again. A matched tool can run immediately. If HOBS cannot verify the active document, choose the file from the list. If no document is available, open one and choose **Check again**.
 
 Use **Favorites → Organize favorites** to group or reorder shortcuts. If a task fails, choose **? → Help me fix this** for step-by-step instructions.
 
