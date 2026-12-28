@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Download the Windows x64 preview · 1.9.16**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.16/HOBS-1.9.16-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Download the Windows x64 preview · 1.9.17**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.17/HOBS-1.9.17-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,27 +33,19 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.16/HOBS-1.9.16-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
+1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.17/HOBS-1.9.17-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
 2. Read **READ-ME-FIRST.txt**, then run **START-HOBS.cmd**.
 3. Open **Help → Setup & walkthroughs**. Use an approved private AI project or add a matter yourself. Use **Ctrl+F** to find a matter or tool. Select **? → Walk me through it** on Launch, Time, Workspace or AI & tools for an illustrated tour.
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**New in 1.9.16**
+**New in 1.9.17**
 
-- Right-click the current matter in the sidebar and choose **Copy client matter number**. The format is always six digits, a hyphen and six digits. The Launch tour shows where to find it.
-- Double-click a matter or press Enter on the highlighted result to switch.
-- **Launch** puts **Open matter resources** above the workspace actions. Use the five tabs to switch between details, work, dates, people and links.
-- **Favorites** lets you collapse categories and drag shortcuts or whole categories in the sidebar and in **Organize favorites**. Word shortcuts have shorter names.
-- **Window layouts** keeps Edit and Delete available for saved layouts after refresh. Delete checks the name and contents again before removing the saved layout. Your open windows stay put.
-- **Matter tracking** keeps the current matter when a shared client clue already fits. You can choose a matter for the current window without saving its title as a permanent link.
-- **HOBSpeak** uses the same H as the taskbar and corrects “FERPTA” to “FIRPTA.” The taskbar recording dot is red when recording and green when stopped.
-- **Voice commands** run a sole match directly. Similar matches still give you a choice.
-- **Speech notices** have a Close button and appear near the bottom. A no-text notice clears after 15 seconds. Use **Last dictation** below Recording after an interruption.
-- **Dictation recovery** offers **Copy full dictation** if you switch windows during insertion. Select any partial text before pasting the full version.
-- **Welcome and walkthroughs** cover HOBSpeak after Workspace. The defaults are **Ctrl+Space** for dictation and **Ctrl+Alt+Space** for commands. Press the same shortcut again to finish.
-- **Built-in vocabulary** now includes 12,306 terms and phrases. Personal additions are optional.
-- **Recording notice** explains what stays on your PC, how activity relates to matters and why time entries need your review. The app list stays in Settings. Your exclusions still apply.
+- **Favorites** — Choose a starter set in the welcome guide or under Organize favorites. Check only the shortcuts you want and select Add selected. Edit a suggested category, rename a group or drag it to the gold line.
+- **Launch** — Matter details opens on Summary. Open matter resources still takes you straight to your links.
+- **Possible match** — See what matched. Choose Match once or, when available, Always match. HOBS shows which clue it will remember. You can forget the choice in the matter editor.
+- **HOBSpeak** — The recovery box shows the full text for 15 seconds. Right-click Last dictation to review, copy or delete up to five recent dictations. HOBS protects the text with your Windows account. Clipboard history may keep a separate copy.
+- **Window layouts** — Capture the current desktop with minimized windows and front-to-back order. Save position keeps your changes when the available space on the same display changes.
 
 **Setting up HOBSpeak and Word**
 
