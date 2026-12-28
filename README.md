@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Download the Windows x64 preview · 1.9.15**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.15/HOBS-1.9.15-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Download the Windows x64 preview · 1.9.16**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.16/HOBS-1.9.16-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,17 +33,31 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.15/HOBS-1.9.15-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
+1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.16/HOBS-1.9.16-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
 2. Read **READ-ME-FIRST.txt**, then run **START-HOBS.cmd**.
 3. Open **Help → Setup & walkthroughs**. Use an approved private AI project or add a matter yourself. Use **Ctrl+F** to find a matter or tool. Select **? → Walk me through it** on Launch, Time, Workspace or AI & tools for an illustrated tour.
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**New in 1.9.15**
+**New in 1.9.16**
 
-- Open **Setup & walkthroughs** for steps to create a project in ChatGPT and bring its reply back to HOBS. Find Word setup under **AI & tools → Office tools → Word**.
-- Organize favorites saves each change. Compact and rail menus now account for display scaling.
-- **Settings → HOBSpeak → Vocabulary** includes 5,630 words and phrases. To get a personal list, select **Create vocabulary ZIP**, attach the file in ChatGPT and use **Add personal word list** for the reply. Your last dictation is protected by your Windows account. Clipboard history or sync can keep a separate copy.
+- Right-click the current matter in the sidebar and choose **Copy client matter number**. The format is always six digits, a hyphen and six digits. The Launch tour shows where to find it.
+- Double-click a matter or press Enter on the highlighted result to switch.
+- **Launch** puts **Open matter resources** above the workspace actions. Use the five tabs to switch between details, work, dates, people and links.
+- **Favorites** lets you collapse categories and drag shortcuts or whole categories in the sidebar and in **Organize favorites**. Word shortcuts have shorter names.
+- **Window layouts** keeps Edit and Delete available for saved layouts after refresh. Delete checks the name and contents again before removing the saved layout. Your open windows stay put.
+- **Matter tracking** keeps the current matter when a shared client clue already fits. You can choose a matter for the current window without saving its title as a permanent link.
+- **HOBSpeak** uses the same H as the taskbar and corrects “FERPTA” to “FIRPTA.” The taskbar recording dot is red when recording and green when stopped.
+- **Voice commands** run a sole match directly. Similar matches still give you a choice.
+- **Speech notices** have a Close button and appear near the bottom. A no-text notice clears after 15 seconds. Use **Last dictation** below Recording after an interruption.
+- **Dictation recovery** offers **Copy full dictation** if you switch windows during insertion. Select any partial text before pasting the full version.
+- **Welcome and walkthroughs** cover HOBSpeak after Workspace. The defaults are **Ctrl+Space** for dictation and **Ctrl+Alt+Space** for commands. Press the same shortcut again to finish.
+- **Built-in vocabulary** now includes 12,306 terms and phrases. Personal additions are optional.
+- **Recording notice** explains what stays on your PC, how activity relates to matters and why time entries need your review. The app list stays in Settings. Your exclusions still apply.
+
+**Setting up HOBSpeak and Word**
+
+For a personal vocabulary supplement, choose **Settings → HOBSpeak → Create vocabulary ZIP**. Attach the file in ChatGPT, then use **Add personal word list** for the reply. HOBS protects your last dictation with your Windows account. Clipboard history or sync can keep a separate copy.
 
 With a copy of your file open in desktop Word, press **Ctrl+Alt+Space** by default, say **“Apply Bold defined terms to this document”** and press the shortcut again. A matched tool can run immediately. If HOBS cannot verify the active document, choose the file from the list. If no document is available, open one and choose **Check again**.
 
@@ -53,6 +67,6 @@ Use **Favorites → Organize favorites** to group or reorder shortcuts. If a tas
 
 Recording is optional. Preparing a ZIP saves a local file. You decide whether to share it and which approved service to use. Review any proposed updates, time entries and deadlines before relying on them.
 
-The public preview omits the private firm directory and optional Office macro packages. Linked services require your own access and configuration. iManage can use a browser or a configured desktop destination.
+The preview includes the Word toolkit. Follow your organization’s macro policy before installing it. Linked services require your own access and configuration. iManage can use a browser or a configured desktop destination.
 
 [Capabilities](CAPABILITIES.md) · [Product vision](VISION.md) · [Development updates](UPDATES.md) · [Proprietary software notice](NOTICE.md)
