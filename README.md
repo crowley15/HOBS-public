@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Download the Windows x64 preview · 1.9.17**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.17/HOBS-1.9.17-Windows-x64-Public.zip) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.18/HOBS-Update.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.18/HOBS-Windows.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.18) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,13 +33,27 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-1. Back up your profile and close HOBS. [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.17/HOBS-1.9.17-Windows-x64-Public.zip) and extract the entire archive to a new local folder.
-2. Read **READ-ME-FIRST.txt**, then run **START-HOBS.cmd**.
-3. Open **Help → Setup & walkthroughs**. Use an approved private AI project or add a matter yourself. Use **Ctrl+F** to find a matter or tool. Select **? → Walk me through it** on Launch, Time, Workspace or AI & tools for an illustrated tour.
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.18/HOBS-Update.zip).
+
+1. Exit HOBS. Move **HOBS-Update.zip** into the folder that contains **START-HOBS.cmd**.
+2. Right-click **HOBS-Update.zip** and select **Extract All**. Open the extracted **HOBS Update** folder.
+3. Double-click **UPDATE-HOBS.cmd**. Leave the inner ZIP closed. The updater backs up your profile and previous app. Press **Enter** when the update finishes.
+
+**First time on this PC?** [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.18/HOBS-Windows.zip).
+
+1. Move **HOBS-Windows.zip** to your Desktop. Right-click it and select **Extract All**.
+2. Open the extracted folder and double-click **START-HOBS.cmd**. Keep this folder for future updates.
+3. Open **Setup & walkthroughs**. Choose **Set up HOBS with ChatGPT** or add a matter yourself. Press **Ctrl+F** to find a matter or tool.
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**New in 1.9.17**
+**New in the Windows preview**
+
+- **Time** shows a bar for each matter with more than five minutes of activity. Choose **Show client names** to see who each matter belongs to. Shorter intervals stay in **Activity evidence**.
+- **HOBSpeak** includes more built-in spellings and recognizes requests to bold and underline defined terms in either order.
+- **Matter chats** connects a matter to a project from a local chat list. Follow the instructions in **Chat setup** for Codex desktop, then open **Launch → briefcase → Resources → Matter chats**. Keep the list private. It contains chat titles and project details.
+
+**More shortcuts**
 
 - **Favorites** — Choose a starter set in the welcome guide or under Organize favorites. Check only the shortcuts you want and select Add selected. Edit a suggested category, rename a group or drag it to the gold line.
 - **Launch** — Matter details opens on Summary. Open matter resources still takes you straight to your links.
