@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.19/HOBS-Update.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.19/HOBS-Windows.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.19) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Update-1.9.20.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Windows-1.9.20.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.20) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,27 +33,27 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.19/HOBS-Update.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Update-1.9.20.zip).
 
-1. Exit HOBS. Move **HOBS-Update.zip** into the folder that contains **START-HOBS.cmd**.
-2. Right-click **HOBS-Update.zip** and select **Extract All**. Open the extracted **HOBS Update** folder.
-3. Double-click **UPDATE-HOBS.cmd**. Leave the inner ZIP closed. The updater backs up your profile and previous app. Press **Enter** when the update finishes.
+1. Exit HOBS. Open the folder with **START-HOBS.cmd**. Create a folder called **Updates** there if you don’t have one yet.
+2. Move **HOBS-Update-1.9.20.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
+3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.20.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
 
-**First time on this PC?** [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.19/HOBS-Windows.zip).
+**First time on this PC?** [Download the full Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Windows-1.9.20.zip).
 
-1. Move **HOBS-Windows.zip** to your Desktop. Right-click it and select **Extract All**.
-2. Open the extracted folder and double-click **START-HOBS.cmd**. Keep this folder for future updates.
-3. Open **Setup & walkthroughs**. Choose **Set up HOBS with ChatGPT** or add a matter yourself. Press **Ctrl+F** to find a matter or tool.
+1. Open the ZIP and drag the **HOBS** folder onto your Desktop. Give it its own location so it doesn’t merge with an older copy.
+2. Open **HOBS** and double-click **START-HOBS.cmd**. Keep the folder together. Its **Updates** folder is ready for later versions.
+3. Follow **Welcome to HOBS**. Create a private project in ChatGPT or use another approved AI workspace. Keep a chat for setup and updates and a separate one for time entries. You can also add a matter by hand. Reopen the tour from **Setup & walkthroughs**.
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**New in HOBS 1.9.19**
+**New in HOBS 1.9.20**
 
-- **Arrange open windows visually.** In **Workspace → Window layouts**, create or edit a layout and choose **Arrange windows visually**. Drag an app into a space or select the space and click the app. Drag a divider to resize it, or draw a line to split a space. Choose **Use arrangement**, save, then apply the layout.
-- **Choose what belongs where.** Outlook’s mailbox and open messages can occupy different spaces. Windows from the same app share a position by default. Assign a particular document separately when it needs its own space. Choose what stays in front, what starts minimized and where other open windows go. Unassigned windows stay put unless you choose a destination.
-- **Use one ZIP for your matter chats.** The regular setup or **Update HOBS information** ZIP asks for matching ChatGPT Cloud and ChatGPT Work projects and conversations across the selected matters. Use one ZIP in your approved AI project. Review the returned links before saving. Look under **Launch → briefcase → Resources**. Only accessible sources can be searched.
-- **Dictate legal terms.** HOBSpeak includes more built-in vocabulary, including *prescriptive easement*, *sua sponte* and *inter alia*. No dictionary import is needed.
-- **Keep your preferences.** Workday routine changes now survive unrelated settings edits. Choose whether to show client names under **Settings → Appearance → Time by matter**.
+- **One welcome tour.** Everyone starts with the same overview. Follow the sidebar from Launch through Time, Workspace and AI & tools. Try a task, skip ahead or finish later. The tour shows how to create a project, bring a matter list back for approval and review a .tim file before importing it into Intapp Time.
+- **A simpler Time page.** Use Notes for reminders, Activity for the day’s totals and corrections, and Files for optional evidence. Choose Export time to save one ZIP. You decide whether to share it with your AI project.
+- **ChatGPT projects.** Cloud opens the linked web project. Work requests a new desktop chat in the saved project. Windows handles the desktop link, including installed apps that register through a package. If several projects match, choose one. Prior conversations no longer fill the shortcut list.
+- **Settings examples.** See a picture of the controls in each of the eleven Settings sections. Under Integrations, save a ChatGPT Work model and reasoning reminder. The desktop app controls the actual selections.
+- **Versioned updates.** Each download has its own name and the update goes in the Updates folder. Older downloads stay in place.
 
 **More shortcuts**
 
