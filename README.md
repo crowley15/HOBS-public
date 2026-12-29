@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Update-1.9.20.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Windows-1.9.20.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.20) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Update-1.9.20.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.20) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -39,9 +39,9 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 2. Move **HOBS-Update-1.9.20.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
 3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.20.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
 
-**First time on this PC?** [Download the full Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Windows-1.9.20.zip).
+**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS.zip).
 
-1. Open the ZIP and drag the **HOBS** folder onto your Desktop. Give it its own location so it doesn’t merge with an older copy.
+1. Right-click **HOBS.zip** and choose **Extract All**. Keep the suggested **HOBS** folder. If a copy of HOBS is already there, use the update above.
 2. Open **HOBS** and double-click **START-HOBS.cmd**. Keep the folder together. Its **Updates** folder is ready for later versions.
 3. Follow **Welcome to HOBS**. Create a private project in ChatGPT or use another approved AI workspace. Keep a chat for setup and updates and a separate one for time entries. You can also add a matter by hand. Reopen the tour from **Setup & walkthroughs**.
 
@@ -53,7 +53,7 @@ For Word, open **AI & tools → Office tools → Word → Word setup**. The Wind
 - **A simpler Time page.** Use Notes for reminders, Activity for the day’s totals and corrections, and Files for optional evidence. Choose Export time to save one ZIP. You decide whether to share it with your AI project.
 - **ChatGPT projects.** Cloud opens the linked web project. Work requests a new desktop chat in the saved project. Windows handles the desktop link, including installed apps that register through a package. If several projects match, choose one. Prior conversations no longer fill the shortcut list.
 - **Settings examples.** See a picture of the controls in each of the eleven Settings sections. Under Integrations, save a ChatGPT Work model and reasoning reminder. The desktop app controls the actual selections.
-- **Versioned updates.** Each download has its own name and the update goes in the Updates folder. Older downloads stay in place.
+- **Versioned updates.** New installations use **HOBS.zip**. Each update has its own version number and goes in **HOBS → Updates**.
 
 **More shortcuts**
 
