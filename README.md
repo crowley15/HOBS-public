@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.18/HOBS-Update.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.18/HOBS-Windows.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.18) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.19/HOBS-Update.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.19/HOBS-Windows.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.19) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -26,20 +26,20 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 | --- | --- |
 | **Get set up** | In **Help** or **Settings**, open **Setup & walkthroughs** and choose **Set up HOBS with ChatGPT**. Prepare one ZIP with the instructions inside, share it with an approved AI project, then review the reply in HOBS. Repeat with **Update HOBS information** as your work changes. |
 | **Start your morning** | Run **Start my workday** to open saved resources. Save a window layout and pin it to Favorites to bring your working arrangement back. |
-| **Switch matters** | Search by client, name or number in **Launch**. Open the matter’s saved iManage destination, ChatGPT Project, Harvey Space, folder or web link. In automatic mode, select the switch notice within 15 seconds to undo. If several matters match, choose one for now or remember the exact match when offered. |
+| **Switch matters** | Search by client, name or number in **Launch**. Open the matter’s saved iManage destination, ChatGPT Cloud or Work link, Harvey Space, folder or web link. In automatic mode, select the switch notice within 15 seconds to undo. If several matters match, choose one for now or remember the exact match when offered. |
 | **See what’s coming up** | Check the **Dashboard preview** in the sidebar. Open the full dashboard to search reviewed work and saved dates, inspect sources and change filters. Choose light or dark mode and a compact or expanded sidebar. |
 | **Work by voice** | Press **Ctrl+Space** to dictate or **Ctrl+Alt+Space** to give a command. Try “Open this matter’s summary” or “Add a time note”. Check your shortcuts and personal vocabulary in Settings. |
 | **Reconstruct the day** | When recording is on, HOBS tracks foreground activity locally. Review matter assignments, add manual notes and exclude unrelated work. **Export time** creates one ZIP for the selected day or date range. |
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.18/HOBS-Update.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.19/HOBS-Update.zip).
 
 1. Exit HOBS. Move **HOBS-Update.zip** into the folder that contains **START-HOBS.cmd**.
 2. Right-click **HOBS-Update.zip** and select **Extract All**. Open the extracted **HOBS Update** folder.
 3. Double-click **UPDATE-HOBS.cmd**. Leave the inner ZIP closed. The updater backs up your profile and previous app. Press **Enter** when the update finishes.
 
-**First time on this PC?** [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.18/HOBS-Windows.zip).
+**First time on this PC?** [Download the Windows x64 ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.19/HOBS-Windows.zip).
 
 1. Move **HOBS-Windows.zip** to your Desktop. Right-click it and select **Extract All**.
 2. Open the extracted folder and double-click **START-HOBS.cmd**. Keep this folder for future updates.
@@ -47,11 +47,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**New in the Windows preview**
+**New in HOBS 1.9.19**
 
-- **Time** shows a bar for each matter with more than five minutes of activity. Choose **Show client names** to see who each matter belongs to. Shorter intervals stay in **Activity evidence**.
-- **HOBSpeak** includes more built-in spellings and recognizes requests to bold and underline defined terms in either order.
-- **Matter chats** connects a matter to a project from a local chat list. Follow the instructions in **Chat setup** for Codex desktop, then open **Launch → briefcase → Resources → Matter chats**. Keep the list private. It contains chat titles and project details.
+- **Arrange open windows visually.** In **Workspace → Window layouts**, create or edit a layout and choose **Arrange windows visually**. Drag an app into a space or select the space and click the app. Drag a divider to resize it, or draw a line to split a space. Choose **Use arrangement**, save, then apply the layout.
+- **Choose what belongs where.** Outlook’s mailbox and open messages can occupy different spaces. Windows from the same app share a position by default. Assign a particular document separately when it needs its own space. Choose what stays in front, what starts minimized and where other open windows go. Unassigned windows stay put unless you choose a destination.
+- **Use one ZIP for your matter chats.** The regular setup or **Update HOBS information** ZIP asks for matching ChatGPT Cloud and ChatGPT Work projects and conversations across the selected matters. Use one ZIP in your approved AI project. Review the returned links before saving. Look under **Launch → briefcase → Resources**. Only accessible sources can be searched.
+- **Dictate legal terms.** HOBSpeak includes more built-in vocabulary, including *prescriptive easement*, *sua sponte* and *inter alia*. No dictionary import is needed.
+- **Keep your preferences.** Workday routine changes now survive unrelated settings edits. Choose whether to show client names under **Settings → Appearance → Time by matter**.
 
 **More shortcuts**
 
