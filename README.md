@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.22/HOBS-Update-1.9.22.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.22/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.22) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.23/HOBS-Update-1.9.23.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.23/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.23) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,13 +33,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.22/HOBS-Update-1.9.22.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.23/HOBS-Update-1.9.23.zip).
 
 1. Exit HOBS. Open the folder with **START-HOBS.cmd**. Create a folder called **Updates** there if you don’t have one yet.
-2. Move **HOBS-Update-1.9.22.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
-3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.22.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
+2. Move **HOBS-Update-1.9.23.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
+3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.23.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
 
-**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.22/HOBS.zip).
+**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.23/HOBS.zip).
 
 1. Right-click **HOBS.zip** and choose **Extract All**. Keep the suggested **HOBS** folder. If a copy of HOBS is already there, use the update above.
 2. Open **HOBS** and double-click **START-HOBS.cmd**. Keep the folder together. Its **Updates** folder is ready for later versions.
@@ -47,7 +47,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**New in HOBS 1.9.22**
+**New in HOBS 1.9.23**
+
+- **Take notes as you review time.** Type below the day’s totals on Activity. Press Enter to save. Add supporting documents on Files.
+- **Find recent matters faster.** Matter menus put the last matter you opened first. The Add matter form lets you stay and edit an unfinished draft.
+- **Recognize more matches.** Automatic switching can use a distinctive client name or matter phrase in a permitted title, including Word. You still choose when the evidence points to more than one matter.
+
+**Also included from 1.9.22**
 
 - **Match your iManage workspace to a matter.** Choose **Add iManage** and paste the address of the matching workspace. With recording and browser addresses enabled, HOBS can recognize that workspace in Edge or Chrome and follow your switching preference.
 - **Already saved a link?** Check it under **Settings → Matter links & resources → Verify saved destinations**. Previously unverified links still need your confirmation.
