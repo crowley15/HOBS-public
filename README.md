@@ -4,7 +4,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Update-1.9.20.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.20) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.21/HOBS-Update-1.9.21.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.21/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.21) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,13 +33,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS-Update-1.9.20.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.21/HOBS-Update-1.9.21.zip).
 
 1. Exit HOBS. Open the folder with **START-HOBS.cmd**. Create a folder called **Updates** there if you don’t have one yet.
-2. Move **HOBS-Update-1.9.20.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
-3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.20.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
+2. Move **HOBS-Update-1.9.21.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
+3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.21.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
 
-**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.20/HOBS.zip).
+**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.21/HOBS.zip).
 
 1. Right-click **HOBS.zip** and choose **Extract All**. Keep the suggested **HOBS** folder. If a copy of HOBS is already there, use the update above.
 2. Open **HOBS** and double-click **START-HOBS.cmd**. Keep the folder together. Its **Updates** folder is ready for later versions.
@@ -47,13 +47,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**New in HOBS 1.9.20**
+**New in HOBS 1.9.21**
 
-- **One welcome tour.** Everyone starts with the same overview. Follow the sidebar from Launch through Time, Workspace and AI & tools. Try a task, skip ahead or finish later. The tour shows how to create a project, bring a matter list back for approval and review a .tim file before importing it into Intapp Time.
-- **A simpler Time page.** Use Notes for reminders, Activity for the day’s totals and corrections, and Files for optional evidence. Choose Export time to save one ZIP. You decide whether to share it with your AI project.
-- **ChatGPT projects.** Cloud opens the linked web project. Work requests a new desktop chat in the saved project. Windows handles the desktop link, including installed apps that register through a package. If several projects match, choose one. Prior conversations no longer fill the shortcut list.
-- **Settings examples.** See a picture of the controls in each of the eleven Settings sections. Under Integrations, save a ChatGPT Work model and reasoning reminder. The desktop app controls the actual selections.
-- **Versioned updates.** New installations use **HOBS.zip**. Each update has its own version number and goes in **HOBS → Updates**.
+- **Add a matter for a repeat client.** Go to **Launch → All matters → Add matter**. Search by client name or number, pick the right client, enter the six-digit matter number and give the matter a name. Review and save. The name you choose stays in place during HOBS updates. You can edit it later.
+- **Find a missing iManage link.** Choose **Add iManage**. For the supported iManage Work search, HOBS opens a browser search using the full client-matter number. It also copies the number for manual search. Open the matching workspace, copy its address and paste it into the box that stays open in HOBS. Once saved, the link opens using your iManage preference.
+- **Reuse open windows.** Start my workday counts matching windows that are already open. If you saved two entries for the same app and one is open, it requests one more. A message window doesn’t count as an Outlook mailbox. Specific website links still open as requested.
+- **Choose your main window.** In Window layouts, choose **Arrange windows visually** and **Focus on an app**. Pick email, a browser, Word, ChatGPT, Excel or another open window. Preview it on the left, center or right before saving.
+- **Find project links during setup and updates.** You can review recent iManage and ChatGPT links from Chrome and Edge and choose what to include. HOBS also asks ChatGPT to suggest project links it can actually access. Check the proposals before saving.
 
 **More shortcuts**
 
