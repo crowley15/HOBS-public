@@ -6,7 +6,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.30/HOBS-Update-1.9.30.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.30/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.30) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.31/HOBS-Update-1.9.31.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.31/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.31) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -35,19 +35,29 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.30/HOBS-Update-1.9.30.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.31/HOBS-Update-1.9.31.zip).
 
 1. Exit HOBS. Open the folder with **START-HOBS.cmd**. Create a folder called **Updates** there if you don’t have one yet.
-2. Move **HOBS-Update-1.9.30.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
-3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.30.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
+2. Move **HOBS-Update-1.9.31.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
+3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.31.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
 
-**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.30/HOBS.zip).
+**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.31/HOBS.zip).
 
 1. Right-click **HOBS.zip** and choose **Extract All**. Keep the suggested **HOBS** folder. If a copy of HOBS is already there, use the update above.
 2. Open **HOBS** and double-click **START-HOBS.cmd**. HOBS automatically creates a **HOBS** shortcut on your desktop the first time it opens. Double-click that icon next time. Leave the folder in place for the shortcut and future updates.
 3. Follow **Welcome to HOBS**. Create a private project in ChatGPT or use another approved AI workspace. Keep a chat for setup and updates and a separate one for time entries. You can also add a matter by hand. Reopen the tour from **Setup & walkthroughs**.
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
+
+**New in HOBS 1.9.31**
+
+**Watch the updated introduction and ten short tutorials.** Start with the [five-minute introduction](https://raw.githubusercontent.com/crowley15/HOBS-public/main/assets/hobs-introduction.mp4), or open **Help → Short video guides** in HOBS. The videos and transcripts are included in the download. Use **?** on a page to find the relevant lesson.
+
+- **Get started.** Create a project, choose which browser links to share, drag the setup ZIP into your chat and bring back the reply. Add a matter by hand or connect iManage.
+- **Track and export time.** Choose recording sources, correct a matter, add evidence and drag the ZIP into your time chat.
+- **Keep your information current.** Review links, keep the project guide up to date and repair an unreadable reply without losing the original request.
+- **Workflows and window layouts.** Save a frequent site, resume or edit a workflow and set up a morning routine. One favorite can remember a different arrangement on your laptop and at your desk.
+- **Get help.** Replay a step in full screen or open a draft with a screenshot for the support team.
 
 **New in HOBS 1.9.30**
 
