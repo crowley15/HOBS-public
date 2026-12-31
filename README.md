@@ -1,10 +1,12 @@
 ![HOBS for Windows](assets/hobs-workday.svg)
 
+[**Watch the HOBS introduction · 5 min 37 sec**](https://raw.githubusercontent.com/crowley15/HOBS-public/main/assets/hobs-introduction.mp4) · You can also watch offline or read the transcript in Help.
+
 **Start with a matter. Open its workspace. Finish with a time draft.**
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.25/HOBS-Update-1.9.25.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.25/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.25) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.26/HOBS-Update-1.9.26.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.26/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.26) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -33,23 +35,28 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.25/HOBS-Update-1.9.25.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.26/HOBS-Update-1.9.26.zip).
 
 1. Exit HOBS. Open the folder with **START-HOBS.cmd**. Create a folder called **Updates** there if you don’t have one yet.
-2. Move **HOBS-Update-1.9.25.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
-3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.25.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
+2. Move **HOBS-Update-1.9.26.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
+3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.26.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
 
-**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.25/HOBS.zip).
+**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.26/HOBS.zip).
 
 1. Right-click **HOBS.zip** and choose **Extract All**. Keep the suggested **HOBS** folder. If a copy of HOBS is already there, use the update above.
-2. Open **HOBS** and double-click **START-HOBS.cmd**. Keep the folder together. Its **Updates** folder is ready for later versions.
+2. Open **HOBS** and double-click **START-HOBS.cmd**. HOBS automatically creates a **HOBS** shortcut on your desktop the first time it opens. Double-click that icon next time. Leave the folder in place for the shortcut and future updates.
 3. Follow **Welcome to HOBS**. Create a private project in ChatGPT or use another approved AI workspace. Keep a chat for setup and updates and a separate one for time entries. You can also add a matter by hand. Reopen the tour from **Setup & walkthroughs**.
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**New in HOBS 1.9.25**
+**New in HOBS 1.9.26**
 
-- **Start your workday with a saved layout.** Save an arrangement in **Workspace → Window layouts**. Choose **Start my workday → Edit routine**, select the layout under **After your apps open**, pick a wait time and choose **Save routine**. HOBS opens or reuses your apps, then arranges available windows once. Existing routines leave windows in place until you opt in.
+- **Meet HOBS.** The welcome tour starts with the introduction video and its transcript. Open **Help** or select **?** on any page for ten short tutorials. The videos work offline with sound, full screen and transcripts.
+- **Create a workflow.** Choose **AI & tools → Workflows → Create workflow**. Type or dictate the steps and paste links. Review the request, drag the ZIP into ChatGPT and bring back the reply for review. Select **Run** to use a saved workflow or select its name to manage it.
+- **Drag your Time ZIP.** After **Export time**, drag the saved ZIP into your chat or select **Open folder**.
+- **Update your information.** Find the outgoing request above the reply ZIP. Back returns you to AI & tools.
+- **Open a linked desktop project.** Try saying “Open ChatGPT Work for this matter” with HOBSpeak.
+- **Arrange your windows.** Choose a saved layout at the bottom of **Start my workday → Edit routine**. Select a delay and save. Your existing routine stays the same until you choose a layout.
 
 **Also included from 1.9.24**
 
