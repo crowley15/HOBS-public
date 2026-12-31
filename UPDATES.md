@@ -1,6 +1,15 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.40/HOBS-Update-1.9.40.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.40/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.41/HOBS-Update-1.9.41.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.41/HOBS.zip)
+
+## [1.9.41](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.41)
+
+- **One timeline.** Click Dashboard in the sidebar. Scroll through meetings, reminders and deadlines in date order. Look for the gold Today heading, local AM/PM times and each item's matter and type.
+- **Check the details.** Search by matter or event, then select an item to see its source and next steps. Date only means no time was provided. Tentative and unverified dates remain labeled. Undated items stay at the end.
+- **Outlook is optional.** Drag a dated item into Outlook, click its arrow for an individual calendar file, or select Export all (.ics) for the dated items in the Dashboard, including those hidden by search. Check uncertain dates before saving them in Outlook.
+- **Your sources.** The Dashboard uses the information you have reviewed in HOBS. Refresh reads your saved information. Use Update HOBS information for a new review.
+
+**Under development** · Consistent automatic switching for saved “Always change” words. Please check the current matter before relying on the assignment. Startup on managed PCs still needs confirmation at sign-in.
 
 ## [1.9.40](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.40)
 
