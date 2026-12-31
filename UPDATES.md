@@ -1,6 +1,15 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.39/HOBS-Update-1.9.39.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.39/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.40/HOBS-Update-1.9.40.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.40/HOBS.zip)
+
+## [1.9.40](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.40)
+
+- **Start my workday.** With a saved layout selected, HOBS maximizes the windows that will be visible, applies the layout, then checks it again 15 seconds later. It can catch a late window without reopening apps. Selecting a different layout cancels the follow-up.
+- **Missing update ZIP.** In Update HOBS information, choose **Create new update ZIP**. The new request needs its own reply. You can also start another update alongside a saved request.
+- **Windows startup.** Open HOBS once after updating. When sign-in is enabled, HOBS backs up an older HOBS startup shortcut and points it directly to START-HOBS.cmd. To create a missing shortcut, go to **Settings → Appearance → Sidebar and startup**, select **Open HOBS when I sign in** and save. Windows startup settings still apply.
+- **Outlook.** HOBS uses the window title first to tell the mailbox from a message. It leaves macro approval to Outlook.
+
+**Under development** · Consistent automatic switching for saved “Always change” words. Please check the current matter before relying on the assignment. Startup on managed PCs still needs confirmation at sign-in.
 
 ## [1.9.39](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.39)
 
