@@ -6,7 +6,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.38/HOBS-Update-1.9.38.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.38/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.38) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.39/HOBS-Update-1.9.39.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.39/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.39) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -35,13 +35,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.38/HOBS-Update-1.9.38.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.39/HOBS-Update-1.9.39.zip).
 
 1. Exit HOBS. Open the folder with **START-HOBS.cmd**. Create a folder called **Updates** there if you don’t have one yet.
-2. Move **HOBS-Update-1.9.38.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
-3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.38.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
+2. Move **HOBS-Update-1.9.39.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
+3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.39.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
 
-**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.38/HOBS.zip).
+**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.39/HOBS.zip).
 
 1. Right-click **HOBS.zip** and choose **Extract All**. Keep the suggested **HOBS** folder. If a copy of HOBS is already there, use the update above.
 2. Open **HOBS** and double-click **START-HOBS.cmd**. HOBS automatically creates a **HOBS** shortcut on your desktop the first time it opens. Double-click that icon next time. Leave the folder in place for the shortcut and future updates.
@@ -49,14 +49,15 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**What’s new in the 1.9.38 pilot**
+**What’s new in the 1.9.39 pilot**
 
-- **Choose a reminder in the Dashboard.** Accept a suggested day or open the full calendar. Drag the tentative reminder to Outlook to keep it. Open **?** for a video example.
-- **Check sign-in** in **Settings → Appearance → Sidebar and startup**. HOBS waits for its files, shows how far it got and can repair an older shortcut.
-- **Set up your day.** Add a trusted local command file to Start my workday. Choose fixed AM and PM times or sunrise and sunset for Windows colors.
-- **Try HOBSpeak.** It now works through speech as you pause. Stop to copy your text, or press Esc while recording to discard it.
+- **Windows startup.** Open HOBS once after updating to refresh the sign-in shortcut. Check it in **Settings → Appearance → Sidebar and startup**.
+- **One Outlook window.** Start my workday checks for an open mailbox and waits for accepted requests without sending them again.
+- **Compact and Rail.** Click away to hide a panel. Click blank space on the sidebar to resume or drag a reply ZIP over it to reveal the drop box.
+- **Quick notes and times.** Enter saves a note right away. You can type **900** for 9 o’clock in a daily color schedule.
+- **See recent chats.** Watch the updated introduction or the matter resources video in Help.
 
-[See the full list of changes since 1.9.25](UPDATES.md) · [Release notes](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.38)
+[See the full list of changes since 1.9.25](UPDATES.md) · [Release notes](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.39)
 
 **Learn HOBS at your own pace**
 

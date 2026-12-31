@@ -1,6 +1,15 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.38/HOBS-Update-1.9.38.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.38/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.39/HOBS-Update-1.9.39.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.39/HOBS.zip)
+
+## [1.9.39](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.39)
+
+- **Windows startup.** Open HOBS once after updating. If sign-in is enabled, HOBS backs up and replaces its earlier startup shortcut. Check the last launch attempt in **Settings → Appearance → Sidebar and startup**. Windows startup settings still apply.
+- **Start my workday.** HOBS looks for a mailbox separately from an open message. It can wait up to a minute for a slow window without repeating an accepted launch. An explicitly saved second window still counts. HOBS skips duplicate command paths and checks for a running copy it can identify.
+- **Compact and Rail.** Click another app to put the panel away. Click blank space on the HOBS sidebar to resume. Clicking a shortcut uses that shortcut. To return a file, drag it over the sidebar and into the drop box.
+- **Time.** Enter saves the first note as typed. Choose **Review notes** to interpret shorthand. Use **Shift+Enter** for a new line.
+- **Daily color schedules.** Type **900** for 9 o’clock. The schedule assumes morning for light and evening for dark. Use **900 PM** or **900 AM** to choose explicitly.
+- **Recent chats.** Watch the new sidebar examples in the introduction and matter resources lesson. Only links associated with the current matter appear.
 
 ## [1.9.38](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.38)
 
