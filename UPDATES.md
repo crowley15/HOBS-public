@@ -1,3 +1,93 @@
+# HOBS for Windows · change list
+
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.38/HOBS-Update-1.9.38.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.38/HOBS.zip)
+
+## [1.9.38](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.38)
+
+- **Choose a reminder.** In Dashboard preview, the full Dashboard or **Matter details → Dates**, choose **Review suggested date**. Accept a day or choose another on the larger calendar. If there’s no suggestion, select **Set a reminder**. A new setup or information update can suggest up to three days based on the source. A confirmed date stays unchanged.
+- **Save the reminder.** Drag the tentative calendar file to Outlook and check it before saving. HOBS shares your choice across these views for this session. If you already saved an item in Outlook, edit that item to avoid a duplicate.
+- **Check startup.** Open **Settings → Appearance → Sidebar and startup**. Leave **Open HOBS when I sign in** selected and choose **Save changes** to repair the shortcut. HOBS now waits up to a minute for its files at sign-in and reports the last step it reached. If Windows has disabled HOBS, select **Open Windows startup apps**, enable HOBS, then choose **Check again**.
+- **Add a workday command.** In **Workspace → Start my workday → Customize**, add a local command file. Paste the full path, check the file and choose **Allow and add**. Save the routine. HOBS runs the file when you start your workday. If the file changes, review it again.
+- **Schedule Windows colors.** Choose **Fixed times** with AM and PM, or **Sunrise and sunset** with a nearby city. HOBS estimates daylight times locally using your Windows clock. Keep HOBS running for scheduled changes.
+- **Finish dictation sooner.** HOBSpeak keeps the parts it has already recognized at pauses and checks the ending when you stop. Press **Esc** during recording to discard it. Finished text is copied and shown for 15 seconds. Use **Last dictation** to retrieve it.
+- **Find previous versions.** Completed backups go in **HOBS → Previous versions**. Matching installers and update ZIPs go in **Previous versions → Updates**. HOBS leaves unrelated files alone and can try again at launch if a file was busy.
+- **Watch the reminder guide.** Select **?** on the Dashboard or open **Help → Short video guides**. The library now has 12 tutorials plus the introduction. Setup, recording, information updates, Workday and Help have revised videos with matching captions and transcripts.
+
+## Previous pilots
+
+### [1.9.37](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.37)
+
+- Replaced older HOBS sign-in shortcuts with a shortcut to the current start command, retaining a backup. An unfamiliar target is shown for your review.
+- Added repair for a missing shortcut in Settings. Turning off sign-in leaves the desktop shortcut in place. Version 1.9.38 adds a startup check and a wait for slow storage.
+
+### [1.9.36](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.36)
+
+- Edit a command HOBSpeak didn’t match. Press Enter or choose **Try edited command**. Your words stay available if another correction is needed.
+- “To export my time” requests today’s export. Specify yesterday or another date to change the period. An invalid date prompts a correction.
+
+### [1.9.35](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.35)
+
+- Matter dates include linked tasks, messages, follow-ups and calendar events, even beyond the Dashboard filter. See **Past and completed** for older items.
+- Items without exact dates can carry a personal reminder shared with the Dashboard during the session. Export all includes upcoming items and reminders.
+
+### [1.9.34](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.34)
+
+- Drag a date or title to Outlook from the preview, Dashboard or matter. Select a due date or follow-up when both are present, or export the dates together.
+- Calendar titles put the event first, followed by client, matter and number when known. Unverified items stay tentative. Undated work appears under **No date set**.
+
+### [1.9.33](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.33)
+
+- Use the arrow by iManage, ChatGPT Cloud, ChatGPT Work or Harvey to reopen up to five verified recent destinations for the matter.
+- Setup and updates request project IDs, conversation IDs and last activity together. HOBS can also match local browser visits to known project addresses. An uncertain match stays out.
+
+### [1.9.32](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.32)
+
+- Name a Word preset, style article and section headings separately, edit list labels and hanging indents, and combine review checklists. Preview the preset before running it. Save presets to Favorites.
+- Word presets check tracking for text and formatting and require visible markup. Try them on a copy and review the result in Word.
+- Open preferences in the sidebar. Create Favorites categories before picking items. Star a matter from its summary. Added the Word preset video.
+
+### [1.9.31](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.31)
+
+- Updated the introduction, walkthroughs and ten tutorials for setup, matter links, recording, exporting, updating, workflows, layouts and help.
+- Reopen a task’s video from its question mark. Read the transcript or watch offline with captions.
+
+### [1.9.30](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.30)
+
+- Save different window arrangements under one favorite. When your screens change, reuse assigned apps with one of six templates or arrange the windows yourself.
+- HOBS remembers which windows were minimized and which was in front. Cancel leaves the saved layout alone.
+
+### [1.9.29](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.29)
+
+- Setup and information updates look for eligible matter links from the past 90 days by default. Choose a Chrome or Edge profile, inspect the links, remove individual links or turn the feature off.
+- HOBS remembers your choice. Recipients see included addresses. The browser database and visit counts stay on your PC.
+
+### [1.9.28](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.28)
+
+- The file for your AI project is named **HOBS Information Update**. The Windows installer is named **HOBS-Update** with its version number.
+- The request includes a project guide and asks the assistant to refresh it when allowed. Check the reply even if the guide needs to be added manually.
+- Choose frequent sites to share for workflow suggestions. Review suggested shortcuts separately from matter changes.
+
+### [1.9.27](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.27)
+
+- Saved workflows appear immediately. Use **Return reply ZIP** to resume a request and **Manage → Edit or rename** to revise a general workflow.
+- Drag ZIPs from setup, updates, workflows and Time. A larger return area appears below requests that expect a reply. Frequent sites can become one-click workflows.
+- Search installed apps and Windows settings with **Ctrl+F**. Find apps by name in Workday. HOBS checks for requested windows and lets them settle before arranging them.
+- Jump to troubleshooting, feedback or offline guides at the top of Help. Expand your message, check the diagnostics ZIP and choose **Open draft email**. You decide whether to send.
+- Video guides gained a timeline and full screen. HOBSpeak recognizes “ChatGPT for Work” as well as “ChatGPT Work”. A direct shortcut click takes priority over the previous menu.
+
+### [1.9.26](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.26)
+
+- Put the introduction in Welcome, added offline lessons and created a desktop shortcut that runs **START-HOBS.cmd**. Restore it from **Setup & walkthroughs**.
+- Create a workflow with typed or dictated steps and optional files. Drag the request to your assistant and review its reply. Run a saved workflow or select its name to manage it.
+- Moved the outgoing information request above the reply. Back returns to **AI & tools**. Retired the separate Send files tool.
+- Drag the Time ZIP directly into your chat. Open the active matter’s ChatGPT Work project by voice. Choose a saved layout at the bottom of the Workday editor.
+
+### [1.9.25](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.25)
+
+- Choose a Windows layout and delay in **Start my workday**. The routine opens or reuses your apps, then applies the layout. Later releases added checks for windows that take longer to open.
+
+---
+
 # Development updates
 
 ## December 23, 2026 — HOBS 1.9.9.5 for Windows
