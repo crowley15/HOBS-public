@@ -6,7 +6,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.44/HOBS-Update-1.9.44.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.44/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.44) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS-Update-1.9.45.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.45) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -35,13 +35,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.44/HOBS-Update-1.9.44.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS-Update-1.9.45.zip).
 
 1. Exit HOBS. Open the folder with **START-HOBS.cmd**. Create a folder called **Updates** there if you don’t have one yet.
-2. Move **HOBS-Update-1.9.44.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
-3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.44.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. When the update finishes, press **Enter** to open HOBS.
+2. Move **HOBS-Update-1.9.45.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
+3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.45.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. HOBS reopens when the update finishes.
 
-**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.44/HOBS.zip).
+**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS.zip).
 
 1. Right-click **HOBS.zip** and choose **Extract All**. Keep the suggested **HOBS** folder. If a copy of HOBS is already there, use the update above.
 2. Open **HOBS** and double-click **START-HOBS.cmd**. HOBS automatically creates a **HOBS** shortcut on your desktop the first time it opens. Double-click that icon next time. Leave the folder in place for the shortcut and future updates.
@@ -49,13 +49,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**What’s new in the 1.9.44 pilot**
+**What’s new in the 1.9.45 pilot**
 
-- **Matter Hub** keeps recent mail tied to the selected matter. Open linked messages and documents, add a time note and rearrange your shortcuts.
-- **Update HOBS information** can now propose specific email links, people and files for review.
-- **Windows sign-in** offers a repair when the startup shortcut has no record of opening HOBS.
+- **Launch** brings the matter summary, email, documents, upcoming dates and open work together. Recent email mixes sent and received messages by message time. A fresh information update can add the sender, a short summary and exact Outlook links.
+- **Work and dates** let you finish a task, edit the details, set a date or add it to today's time notes. Calendar exports use your naming preferences.
+- **Updates** can now prepare the files and offer a restart from inside HOBS. Windows may still ask for permission. Automatic launch at sign-in remains under development.
 
-[See the full list of changes since 1.9.25](UPDATES.md) · [Release notes](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.44)
+[See the full list of changes since 1.9.25](UPDATES.md) · [Release notes](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.45)
 
 **Learn HOBS at your own pace**
 

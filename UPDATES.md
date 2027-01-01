@@ -1,6 +1,16 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.44/HOBS-Update-1.9.44.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.44/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS-Update-1.9.45.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS.zip)
+
+## [1.9.45](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.45)
+
+- **Launch** brings the matter summary, email, documents, upcoming dates and open work together. Recent email mixes sent and received messages by message time. A fresh information update can add the sender, a short summary and exact Outlook links.
+- **Work and dates** let you finish a task, edit the details, set a date or add it to today's time notes. Calendar exports use your naming preferences.
+- **Updates** can now prepare the files and offer a restart from inside HOBS. Windows may still ask for permission. Automatic launch at sign-in remains under development.
+- **Open an email** to try the exact item in classic Outlook first, then its Microsoft 365 link. Right-click for the web action or a verified filed copy when available. A subject alone never launches a search. Choose Update HOBS information for a first historical search and 60-day refreshes on fully covered matters. Access depends on your authorized sources.
+- **Email group** lets you drag contacts into To or Cc, save a matter preset and review a draft. Client correspondence uses the client name. External groups use the matter name. You can change the subject.
+- **HOBSpeak** shows a short sidebar receipt when it can confirm insertion. Otherwise, a five-second preview and a copy button help you recover the text. Last dictation stays available.
+- **Start my workday** keeps you on the current page. In Launch, choose Repair startup if HOBS reports an issue. Confirm automatic startup at your next sign-in.
 
 ## [1.9.44](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.44)
 
