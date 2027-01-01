@@ -1,6 +1,16 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.43/HOBS-Update-1.9.43.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.43/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.44/HOBS-Update-1.9.44.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.44/HOBS.zip)
+
+## [1.9.44](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.44)
+
+- **Launch** returns to Matter Hub. Open Details and use Back to Matter Hub. Use the arrows beside connected project shortcuts for recent pages. Choose Customize to swap tiles or lists. Add note saves a draft in Time without leaving the Hub.
+- **Recent email** filters out HOBS support, conflicting matter numbers and subjects without a reliable match. An information update can bring back exact Outlook links and documents. Review the proposals under Email and documents and select Include for the ones you want.
+- **Open email and documents** with a click. HOBS tries classic Outlook when it has a message identity that it can check. Otherwise it uses an exact web link or offers a subject search. Right-click a document to show it in its folder.
+- **Email group** combines saved contacts and reviewed To and Cc participants. Choose recipients, customize the subject and review the draft in Outlook. HOBS never sends it.
+- **Dates** can be dragged to Outlook. Right-click a date to save it to Downloads. For undated work you can accept or change a suggested personal follow-up. It does not change a deadline.
+- **AI & tools** follows the Workspace layout.
+- **Windows sign-in** now reports the shortcut and sign-in command separately. If startup is on and the shortcut has never reported a start, Launch offers to replace it with the Windows sign-in command. The command still runs START-HOBS.cmd. Windows settings and organization policies remain in control.
 
 ## [1.9.43](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.43)
 
