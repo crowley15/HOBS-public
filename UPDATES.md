@@ -1,6 +1,17 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.42/HOBS-Update-1.9.42.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.42/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.43/HOBS-Update-1.9.43.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.43/HOBS.zip)
+
+## [1.9.43](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.43)
+
+- **Launch** now opens Matter Hub for the selected matter. See its summary, open a folder, start an email draft or use your saved matter links. Choose **Customize** to change the lists, shortcuts and time totals.
+- **Recent email and documents** refresh from permitted local activity while the Hub is visible. Reviewed updates can supply Outlook links. Open a linked message or search for a subject in Outlook. Drag dates into Outlook and check the timing first.
+- **Matter recognition** uses distinctive phrases from approved updates. Save an **Always change** choice for a unique word to recognize it in another window. Shared words still need review. A saved chat ID helps only when the foreground app exposes it.
+- **Windows updates** appear on the sidebar when HOBS starts and finds a newer public pilot. Read the changes and choose **Download update**. The ZIP goes to your Updates folder. You still choose when to install it.
+- **HOBSpeak** keeps more context across pauses. When it cannot confirm delivery, use the temporary copy button or Last dictation. Check the field before pasting.
+- **Windows apps** are available from Ctrl+F. Search for **Open an app or shortcut** or **Spotify**. Windows permissions still apply.
+
+**Pilot checks** · Please check sign-in on your work PC and review your automatic time assignments. HOBS uses the activity you allow and reviewed records. It does not continuously read your mailbox.
 
 ## [1.9.42](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.42)
 
