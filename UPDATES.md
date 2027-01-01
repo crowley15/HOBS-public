@@ -1,6 +1,14 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.41/HOBS-Update-1.9.41.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.41/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.42/HOBS-Update-1.9.42.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.42/HOBS.zip)
+
+## [1.9.42](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.42)
+
+- **If HOBS didn’t open at sign-in**, open **Settings → Appearance → Sidebar and startup**. Check **Open HOBS when I sign in**, select **Use Windows sign-in command** and choose **Save changes**. HOBS backs up its Startup folder shortcut and uses the same START-HOBS.cmd through your Windows account. Your desktop shortcut stays in place.
+- **To check the change**, save your work, sign out of Windows and sign in again. If HOBS stays closed, open it from the desktop and return to **Sidebar and startup** to see how far it got. If Windows turned startup off, choose **Open Windows startup apps** and check HOBS there.
+- **Opening twice** brings the first HOBS window back, including when it was minimized. A second request during loading waits for the first window. Starting HOBS manually preserves the last startup result.
+
+**Under development** · Sign-in on managed PCs still needs confirmation. Please also check automatic matter assignments when using saved “Always change” words.
 
 ## [1.9.41](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.41)
 
