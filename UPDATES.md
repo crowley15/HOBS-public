@@ -2,6 +2,14 @@
 
 [Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS-Update-1.9.45.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS.zip)
 
+**Reissued to fix information updates.** Large matter lists could stop HOBS from creating a request ZIP. This download corrects that problem.
+
+**Already on 1.9.45?** Download the update again using the link above. HOBS only offers newer version numbers automatically.
+
+1. Exit HOBS. Save the new update ZIP in the `HOBS\Updates` folder.
+2. Choose **Extract All** and select a new folder inside Updates, such as `Reissue`. Run `UPDATE-HOBS-1.9.45.cmd` from that new folder. Leave the inner ZIP closed.
+3. When HOBS reopens, go to **AI & tools → Update HOBS information** and create a new request ZIP.
+
 ## [1.9.45](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.45)
 
 - **Launch** brings the matter summary, email, documents, upcoming dates and open work together. Recent email mixes sent and received messages by message time. A fresh information update can add the sender, a short summary and exact Outlook links.

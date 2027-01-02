@@ -8,6 +8,8 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 [**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS-Update-1.9.45.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.45) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
+**Reissued to fix information updates.** Large matter lists could stop HOBS from creating a request ZIP. This download corrects that problem. Already using 1.9.45? Download the update again, extract it into a fresh folder under `HOBS\Updates` and run `UPDATE-HOBS-1.9.45.cmd`.
+
 ## HOBS on Windows
 
 <table>
