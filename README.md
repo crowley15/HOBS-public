@@ -6,7 +6,7 @@
 
 HOBS keeps a matter’s documents, AI projects, shortcuts and activity together in a Windows sidebar. Switch matters as your day changes. When you’re ready, export your notes and recorded work for a draft you can check and edit.
 
-[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.47/HOBS-Update-1.9.47.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.47/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.47) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
+[**Update HOBS**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.48/HOBS-Update-1.9.48.zip) · [**First install for Windows x64**](https://github.com/crowley15/HOBS-public/releases/download/v1.9.48/HOBS.zip) · [What’s new](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.48) · [Setup](#get-started) · [Interface tour](SHOWCASE.md) · [FAQ](FAQ.md) · [Previous 1.9.9 builds](Previous-versions/1.9.9/) · [Release history](https://github.com/crowley15/HOBS-public/releases)
 
 ## HOBS on Windows
 
@@ -35,13 +35,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 ## Get started
 
-**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.47/HOBS-Update-1.9.47.zip).
+**Already have HOBS?** [Download the update ZIP](https://github.com/crowley15/HOBS-public/releases/download/v1.9.48/HOBS-Update-1.9.48.zip).
 
 1. Exit HOBS. Open the folder with **START-HOBS.cmd**. Create a folder called **Updates** there if you don’t have one yet.
-2. Move **HOBS-Update-1.9.47.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
-3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.47.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. HOBS reopens when the update finishes.
+2. Move **HOBS-Update-1.9.48.zip** into **Updates**. Right-click the ZIP, select **Extract All** and use the suggested folder.
+3. Open the extracted folder and double-click **UPDATE-HOBS-1.9.48.cmd**. Leave the second ZIP inside it closed. HOBS backs up your profile and the previous app. HOBS reopens when the update finishes.
 
-**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.47/HOBS.zip).
+**First time on this PC?** [Download HOBS.zip for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.48/HOBS.zip).
 
 1. Right-click **HOBS.zip** and choose **Extract All**. Keep the suggested **HOBS** folder. If a copy of HOBS is already there, use the update above.
 2. Open **HOBS** and double-click **START-HOBS.cmd**. HOBS automatically creates a **HOBS** shortcut on your desktop the first time it opens. Double-click that icon next time. Leave the folder in place for the shortcut and future updates.
@@ -49,14 +49,13 @@ HOBS keeps a matter’s documents, AI projects, shortcuts and activity together 
 
 For Word, open **AI & tools → Office tools → Word → Word setup**. The Windows ZIP includes toolkit 1.3.6. Back up your existing module and follow the setup steps in desktop Word. Check the document name before clicking a tool. The tool runs on that document when HOBS can verify it. Use **Details** to choose another document or save a favorite. Try it on a copy first.
 
-**What’s new in the 1.9.47 pilot**
+**What’s new in the 1.9.48 pilot**
 
-- **Launch keeps its four lists.** Recent email, Upcoming dates, Documents and Work stay in place. In Documents, the open folder marks a local file. The dotted M marks an iManage document. Choose **+** to link a document. Check its name and version before saving.
-- **Create an Intapp file in Time.** Drag a new Time ZIP into your chat. Drop the reply ZIP back into Time and review the entries. Choose a small, previously accepted .tim example the first time. Save the .tim in Downloads or your preferred folder. Check it before importing once in Intapp.
-- **Drag a suggested date to Outlook** to create a tentative reminder. Export all leaves unaccepted suggestions out. HOBS spreads flexible follow-ups over lighter weekdays and keeps specific dates tied to the work.
-- **Open a message once.** HOBS tries Classic Outlook first. If Outlook may already have opened it, the web option stays available on right-click. New information requests ask for a short description of the message itself.
+- **Find a matter by description.** Open Launch → All matters. Type a phrase like “landlord consent for a sublease” and choose **Find by description**. Review up to three matches from saved names and summaries.
+- **Check a possible match while recording.** When ordinary rules cannot identify the matter, open Recording status to see whether the wording points to a saved summary. You decide whether to change matters.
+- **Work offline.** The comparison runs on your computer. It needs no AI account, API key, internet connection or dedicated graphics card.
 
-[See the full list of changes since 1.9.25](UPDATES.md) · [Release notes](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.47)
+[See the full list of changes since 1.9.25](UPDATES.md) · [Release notes](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.48)
 
 **Learn HOBS at your own pace**
 

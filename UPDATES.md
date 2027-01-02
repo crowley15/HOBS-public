@@ -1,6 +1,14 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.47/HOBS-Update-1.9.47.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.47/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.48/HOBS-Update-1.9.48.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.48/HOBS.zip)
+
+## [1.9.48](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.48)
+
+- **Find a matter by description.** Open Launch → All matters. Type a phrase like “landlord consent for a sublease” and choose **Find by description**. Review up to three matches from saved names and summaries.
+- **Check a possible match while recording.** When ordinary rules cannot identify the matter, open Recording status to see whether the wording points to a saved summary. You decide whether to change matters.
+- **Work offline.** The comparison runs on your computer. It needs no AI account, API key, internet connection or dedicated graphics card.
+- **What stays the same.** Your recording permissions, switching rules and time entries stay in your control. A similar description alone cannot switch matters or assign time. Close matches can still be wrong.
+- **Compatibility.** This preview uses a bundled CPU model on Windows x64 with AVX2 and supports up to 2,000 matter descriptions. If unavailable, use the existing name and number search. The first comparison takes longer while HOBS prepares the saved descriptions in memory.
 
 ## [1.9.47](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.47)
 
