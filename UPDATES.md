@@ -1,6 +1,16 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.46/HOBS-Update-1.9.46.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.46/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.47/HOBS-Update-1.9.47.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.47/HOBS.zip)
+
+## [1.9.47](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.47)
+
+- **Launch keeps its four lists.** Recent email, Upcoming dates, Documents and Work stay in place. In Documents, the open folder marks a local file. The dotted M marks an iManage document. Choose **+** to link a document. Check its name and version before saving.
+- **Create an Intapp file in Time.** Drag a new Time ZIP into your chat. Drop the reply ZIP back into Time and review the entries. Choose a small, previously accepted .tim example the first time. Save the .tim in Downloads or your preferred folder. Check it before importing once in Intapp.
+- **Drag a suggested date to Outlook** to create a tentative reminder. Export all leaves unaccepted suggestions out. HOBS spreads flexible follow-ups over lighter weekdays and keeps specific dates tied to the work.
+- **Open a message once.** HOBS tries Classic Outlook first. If Outlook may already have opened it, the web option stays available on right-click. New information requests ask for a short description of the message itself.
+- **Recording and time review.** Reviewing activity can run alongside recording. HOBS retries a temporary file lock before reporting a recording problem.
+- **Windows updates.** From this build onward, the restart button runs the checked update command. The updater still needs Windows approval and uses START-HOBS.cmd to reopen HOBS. If the restart fails, use the manual steps in the release notes.
+- **Document sources.** The iManage link must identify a document on the saved workspace server. A name from Recent is only a suggestion. HOBS never substitutes a cached copy for a managed document. Access, editing and check-in remain with iManage.
 
 ## [1.9.46](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.46)
 
