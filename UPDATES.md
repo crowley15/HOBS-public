@@ -1,16 +1,25 @@
 # HOBS for Windows · change list
 
-[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS-Update-1.9.45.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.45/HOBS.zip)
+[Update an existing installation](https://github.com/crowley15/HOBS-public/releases/download/v1.9.46/HOBS-Update-1.9.46.zip) · [First install for Windows x64](https://github.com/crowley15/HOBS-public/releases/download/v1.9.46/HOBS.zip)
+
+## [1.9.46](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.46)
+
+- **Bring your email and documents into Launch.** Review the ready links together, filter by matter and skip anything you don’t want. The import receipt shows what was saved. HOBS no longer stops at 500 links.
+- **Recover missing links.** If you already approved an update but missed the links, open AI & tools → Update HOBS information → Import results → Recover missing email and document links. Choose the original reply ZIP and review the missing links. Your other changes stay in place.
+- **Plan your follow-ups.** Dashboard puts suggested reminders in date order. Open a suggestion to see why, then accept or change it. A suggestion stays out of calendar exports until you confirm it.
+- **Open a specific message.** HOBS tries Classic Outlook first, then a verified filed copy when available, then the direct link in Microsoft 365. Moved messages can be checked in folders within the same mailbox. Access and available identifiers determine which route works.
+- **Use the Matter Hub.** Work titles are shorter. Open an item for the full text. Look for messages from Inbox and Sent Items, contacts from To and Cc, and recent files in your linked matter folder. Check each group before opening a draft.
+- **HOBSpeak** uses the sidebar colors for its copy preview. Startup troubleshooting stays in Settings. Automatic sign-in on managed PCs remains under development.
+
+## [1.9.45](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.45)
 
 **Reissued to fix information updates.** Large matter lists could stop HOBS from creating a request ZIP. This download corrects that problem.
 
-**Already on 1.9.45?** Download the update again using the link above. HOBS only offers newer version numbers automatically.
+**Already on 1.9.45?** Download the update again from the 1.9.45 release. HOBS only offers newer version numbers automatically.
 
 1. Exit HOBS. Save the new update ZIP in the `HOBS\Updates` folder.
 2. Choose **Extract All** and select a new folder inside Updates, such as `Reissue`. Run `UPDATE-HOBS-1.9.45.cmd` from that new folder. Leave the inner ZIP closed.
 3. When HOBS reopens, go to **AI & tools → Update HOBS information** and create a new request ZIP.
-
-## [1.9.45](https://github.com/crowley15/HOBS-public/releases/tag/v1.9.45)
 
 - **Launch** brings the matter summary, email, documents, upcoming dates and open work together. Recent email mixes sent and received messages by message time. A fresh information update can add the sender, a short summary and exact Outlook links.
 - **Work and dates** let you finish a task, edit the details, set a date or add it to today's time notes. Calendar exports use your naming preferences.
